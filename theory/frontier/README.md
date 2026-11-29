@@ -53,7 +53,7 @@
 
 > 上方保留人工导读与主题分组。本节列出本目录内全部 Git 已追踪 Markdown 文件，包含综述与索引，不含 README。按文件路径排序。
 
-**共 117 份文档。**
+**共 118 份文档。**
 
 - [3DROID：可渲染 3D Gaussian 機器人數據集與逐場景可靠性度量 (3DROID: A Renderable 3D Gaussian Dataset with Measured Per-Scene Reliability)](./3droid_a_renderable_3d_gaussian_dataset_with_measured_per_sc_dissection.md)
 - [生物物理線蟲神經環路作為視覺魯棒機器人操作的「任務無關動力學核心」 (A Biophysically Detailed C. elegans Circuit as a Task-Agnostic Dynamical Core for Visually Robust Robot Manipulation)](./a_biophysically_detailed_c_elegans_circuit_as_a_task_agnosti_dissection.md)
@@ -80,6 +80,7 @@
 - [DEFLECT：用时间反事实偏好学习训练抗延迟的异步 VLA](./deflect_temporal_counterfactual_preference_learning_for_dela_dissection.md)
 - [Déjà Vu：具身智能的经验反馈学习框架 (Dejavu: Towards Experience Feedback Learning for Embodied Intelligence)](./dejavu_towards_experience_feedback_learning_for_embodied_int_dissection.md)
 - [DeltaWAM：以 Delta Token 為單位的變更中心世界動作模型 (DeltaWAM: Change-Centric Visual Foresight via Delta Tokens for an Efficient World-Action Model)](./deltawam_change_centric_visual_foresight_via_delta_tokens_fo_dissection.md)
+- [DemoFoundry：用 Coding Agent 与生成式渲染合成照片级真实机器人数据（DemoFoundry: Toward Scalable Photorealistic Robot Data with Coding Agents and Generative Rendering）](./demofoundry_toward_scalable_photorealistic_robot_data_with_c_dissection.md)
 - [DetAug：面向零样本避障的「障碍盲」轨迹增强 (Obstacle-Blind Trajectory Augmentation for Zero-shot Obstacle Avoidance)](./detaug_obstacle_blind_trajectory_augmentation_for_zero_shot_dissection.md)
 - [第一人称视频语言模型能否同时捕捉手部和物体中心线索？(Do Egocentric Video-Language Models Capture Both Hand- and Object-Centric Cues?)](./do_egocentric_video_language_models_capture_both_hand_and_ob_dissection.md)
 - [DRIFT：用残差流适配器解码 VLM 的连续输出 (DRIFT: A Residual Flow Adapter for Decoding Continuous Outputs in Vision-Language Models)](./drift_a_residual_flow_adapter_for_decoding_continuous_output_dissection.md)
