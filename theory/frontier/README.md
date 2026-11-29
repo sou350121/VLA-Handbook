@@ -53,7 +53,7 @@
 
 > 上方保留人工导读与主题分组。本节列出本目录内全部 Git 已追踪 Markdown 文件，包含综述与索引，不含 README。按文件路径排序。
 
-**共 118 份文档。**
+**共 119 份文档。**
 
 - [3DROID：可渲染 3D Gaussian 機器人數據集與逐場景可靠性度量 (3DROID: A Renderable 3D Gaussian Dataset with Measured Per-Scene Reliability)](./3droid_a_renderable_3d_gaussian_dataset_with_measured_per_sc_dissection.md)
 - [生物物理線蟲神經環路作為視覺魯棒機器人操作的「任務無關動力學核心」 (A Biophysically Detailed C. elegans Circuit as a Task-Agnostic Dynamical Core for Visually Robust Robot Manipulation)](./a_biophysically_detailed_c_elegans_circuit_as_a_task_agnosti_dissection.md)
@@ -112,6 +112,7 @@
 - [手物交互多视角联合生成：HarmoHOI (Harmonizing Appearance and 3D Motion for Multi-view Hand-Object Interaction Synthesis)](./harmohoi_harmonizing_appearance_and_3d_motion_for_multi_view_dissection.md)
 - [基于轨迹分割的人类高效大规模机器人后训练框架 (HELP: Human-Efficient Large-Scale Robot Post-Training with Rollout Segmentation)](./help_human_efficient_large_scale_robot_post_training_with_ro_dissection.md)
 - [HexaShell：用薄封装探测 VLM 编码 Agent 作为机器人编码 Agent 的上限 (HexaShell: A Thin Harness for Exploring the Limits of VLM Agents as Robot Coding Agents)](./hexashell_a_thin_harness_for_exploring_the_limits_of_vlm_age_dissection.md)
+- [HoloBrain-0.5：标准化 URDF 与双动作头的跨本体 VLA (HoloBrain-0.5 Technical Report)](./holobrain_05_technical_report_dissection.md)
 - [人即人形：从主客体人类视频中零样本学习人形机器人控制 (Human-as-Humanoid: Enabling Zero-Shot Humanoid Learning from Ego-Exo Human Videos with Human-Aligned Embodiments)](./human_as_humanoid_enabling_zero_shot_humanoid_learning_from_dissection.md)
 - [HumanEgo：用几分钟人类第一视角视频零样本学出机器人操作策略 (HumanEgo: Zero-Shot Robot Learning from Minutes of Human Egocentric Videos)](./humanego_zero_shot_robot_learning_from_minutes_of_human_egoc_dissection.md)
 - [IGen: 从开放世界图像可扩展生成机器人学习数据 (IGen: Scalable Data Generation for Robot Learning from Open-World Images)](./igen_scalable_data_generation_for_robot_learning_from_open_w_dissection.md)
