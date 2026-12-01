@@ -292,10 +292,15 @@
     "https://www.xiaohongshu.com/explore/6b0cdbe6000000002c00f73b",
     "https://www.xiaohongshu.com/explore/6ab138de0000000036029b7b",
     "https://www.xiaohongshu.com/explore/6b0cf928000000002b02889e",
-    "https://www.xiaohongshu.com/explore/6b09a3b1000000002a038cce"
+    "https://www.xiaohongshu.com/explore/6b09a3b1000000002a038cce",
+    "https://www.xiaohongshu.com/explore/6a742ada000000000801124d",
+    "https://www.xiaohongshu.com/explore/6aeed60800000000060202f8",
+    "https://www.xiaohongshu.com/explore/69709333000000001a03743e",
+    "https://www.xiaohongshu.com/explore/6afd9013000000002a03af1f",
+    "https://www.xiaohongshu.com/explore/6a4d1a89000000000f03395d"
   ],
-  "count": 293,
-  "last_updated": "2026-11-30",
+  "count": 298,
+  "last_updated": "2026-12-01",
   "runs": [
     {
       "date": "2026-04-17",
@@ -1022,6 +1027,30 @@
         "6ab138de0000000036029b7b",
         "6b0cf928000000002b02889e",
         "6b09a3b1000000002a038cce"
+      ],
+      "report": "2026-11-29-codex-weekly.md"
+    },
+    {
+      "date": "2026-11-29",
+      "run_id": "xhs-vla-20261129-b03",
+      "collected_at": "2026-12-01",
+      "source_read_date": "2026-11-30",
+      "searches": 2,
+      "detail_attempts": 6,
+      "new_added": 5,
+      "experiment_or_project": 4,
+      "critique_or_discussion": 1,
+      "excluded_or_unverified": 1,
+      "weekly_batch_total_new": 13,
+      "incremental_series_total_new": 171,
+      "target": 30,
+      "status": "partial",
+      "new_note_ids": [
+        "6a742ada000000000801124d",
+        "6aeed60800000000060202f8",
+        "69709333000000001a03743e",
+        "6afd9013000000002a03af1f",
+        "6a4d1a89000000000f03395d"
       ],
       "report": "2026-11-29-codex-weekly.md"
     }
