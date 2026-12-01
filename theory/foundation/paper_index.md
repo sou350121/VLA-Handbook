@@ -656,6 +656,8 @@
 | FreshVLA: Frequency-Regularized Time Scale Hierarchical Latent Actions for Vision-Language-Action Models | [link](https://arxiv.org/abs/2611.33635) | 🔧 daily 2026-11-26 |
 | Best-of-$N$ Test-Time Steering Can Lead to Reward Hacking in Vision-Language-Action Models | [link](https://arxiv.org/abs/2611.33398) | [RL] 🔧 daily 2026-11-26 |
 | A Failure-Driven Data Flywheel for Post-Training Vision-Language-Action Models | [link](https://arxiv.org/abs/2611.34698) | [VLA后训] 🔧 daily 2026-11-27 |
+| FurnitureVLA: Learning Long-Horizon Bimanual Furniture Assembly with Vision-Language-Action Model | [link](https://arxiv.org/abs/2607.01212) | [世界模型] 🔧 daily 2026-12-01 |
+| CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation | [link](https://arxiv.org/abs/2611.37948) | 🔧 daily 2026-12-01 |
 
 ### 動作生成
 
@@ -752,6 +754,7 @@
 | RePace: Reasoning about Demonstration Speedup for Faster Vision-Language-Action Policies | [link](https://arxiv.org/abs/2611.34864) | [VLA后训] 🔧 daily 2026-11-27 |
 | Keep or Roll Back? Out-of-Loop Judges for Self-Improving VLA and End-to-End Embodied Policies | [link](https://arxiv.org/abs/2611.33794) | 🔧 daily 2026-11-27 |
 | DriftWAM: Faster World-Action Models via Action-Aware Video Drifting | [link](https://tldr.takara.ai/p/2611.33797) | [VLA后训] 🔧 daily 2026-11-27 |
+| The Geometry of Flow-Matching Uncertainty: A Cost-free Uncertainty Proxy and Its Application in Flow-based VLA Failure Detection | [link](https://arxiv.org/abs/2607.27933) | 🔧 daily 2026-12-01 |
 
 ### 數據
 
@@ -850,6 +853,7 @@
 | FORTH: Grounding Tactile VLA Execution via Forward-Only Proxy-Control Pairing | [link](https://arxiv.org/abs/2611.26744) | 🎯 tactile \| 🔧 daily 2026-11-23 |
 | ViTacLab: Physically Consistent Visuo-Tactile Simulation, Benchmarking, and Representation Learning for Robotic Manipulation | [link](https://arxiv.org/abs/2611.32476) | 🎯 tactile \| 🔧 daily 2026-11-25 |
 | CoTacWAM: Joint Modeling of Vision and Touch for Robotic Manipulation | [link](https://arxiv.org/abs/2611.34117) | 🎯 tactile \| 🔧 daily 2026-11-26 |
+| COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields | [link](https://arxiv.org/abs/2611.37941) | 🎯 tactile \| 🔧 daily 2026-12-01 |
 
 ### 其他
 
