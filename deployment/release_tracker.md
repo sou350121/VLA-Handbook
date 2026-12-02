@@ -294,3 +294,5 @@
 | 2026-11-23 | Genesis | sim | v1.5.0 released |  | github_release | https://github.com/Genesis-Embodied-AI/genesis-world/releases/tag/v1.5.0 |
 | 2026-12-01 | NVIDIA Robotics | product | NVIDIA推出面向物理AI的全栈安全平台Halos，其IGX Thor芯片获TÜV莱茵IEC 61508认证。 | ⚡ | news | https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/ |
 | 2026-12-01 | MuJoCo | sim | 4.1.0 released |  | github_release | https://github.com/google-deepmind/mujoco/releases/tag/4.1.0 |
+| 2026-12-02 | NVIDIA Robotics | product | NVIDIA在GTC华盛顿特区发布面向人形机器人和导航的新开放模型、通过TÜV Rheinland安全认证的IGX Thor机器人芯片，以及与Agile Robots合作的研究型人形机器人Agile ONE SN（计划2027年初推出）。 | ⚡ | news | https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/?amp%3Bpreview=true&amp%3Bpreview_id=100367&utm_source=superpowerdaily-com&utm_medium=referral&utm_campaign=nvidia-s-rev-lebaredian-urges-pairing-workers-with-robots-to-build-us-ai-infrast&utm_content=article-link-5 |
+| 2026-12-01 | Skild AI | product | Skild AI 发布博客，介绍其将智能体编写的机器人代码运行在 OpenShell 沙箱中，通过预先设定的文件、网络和硬件访问策略来限制代码权限。 | 🔧 | news | https://www.skild.ai/blogs/openshell |
