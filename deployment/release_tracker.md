@@ -293,3 +293,4 @@
 | 2026-11-17 | Xpeng Robotics | product | 小鹏集团在2026年第三季度财报中披露，新一代人形机器人正在向年底的规模量产里程碑加速前进。 | ⚡ | news | https://www.xiaopeng.com/news/company_news/5621.html |
 | 2026-11-23 | Genesis | sim | v1.5.0 released |  | github_release | https://github.com/Genesis-Embodied-AI/genesis-world/releases/tag/v1.5.0 |
 | 2026-12-01 | NVIDIA Robotics | product | NVIDIA推出面向物理AI的全栈安全平台Halos，其IGX Thor芯片获TÜV莱茵IEC 61508认证。 | ⚡ | news | https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/ |
+| 2026-12-01 | MuJoCo | sim | 4.1.0 released |  | github_release | https://github.com/google-deepmind/mujoco/releases/tag/4.1.0 |
