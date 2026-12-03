@@ -660,6 +660,8 @@
 | CogACT2: Pretraining Simple Vision-Language-Action Models for Strong and Generalizable Robotic Manipulation | [link](https://arxiv.org/abs/2611.37948) | 🔧 daily 2026-12-01 |
 | PONIX: Pseudo-Task-Free Continual Adaptation of Vision-Language-Action Models | [link](https://arxiv.org/abs/2612.01467) | [VLA后训] 🔧 daily 2026-12-02 |
 | MIKU: Training-Free Adaptation of Vision-Language-Action Models via Retrieval-Augmented Flow Steering | [link](https://arxiv.org/abs/2612.00519) | [VLA后训] 🔧 daily 2026-12-02 |
+| LongContextVLA: Scaling Robot Memory to Hundreds of Images via Reasoning | [link](https://arxiv.org/abs/2612.03534) | 🔧 daily 2026-12-03 |
+| Scaling Gain Estimator: Learning to Allocate Test-Time Compute Dynamically for Vision-Language-Action Models | [link](https://arxiv.org/abs/2612.02941) | 🔧 daily 2026-12-03 |
 
 ### 動作生成
 
@@ -791,6 +793,7 @@
 | AIRoA-0: Long-Horizon, Precise, Cross-Embodiment Manipulation from Handheld Data | [link](https://arxiv.org/abs/2611.03815) | 🔧 daily 2026-11-04 |
 | EgoX: Egocentric Cross-Embodiment Manipulation with Embodiment Dreaming | [link](https://tldr.takara.ai/p/2611.16728) | 🔧 daily 2026-11-14 |
 | RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation | [link](https://arxiv.org/abs/2611.32016) | [RL] 🔧 daily 2026-11-25 |
+| Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning | [link](https://arxiv.org/abs/2612.02557) | [RL] 🔧 daily 2026-12-03 |
 
 ### 部署
 
@@ -811,6 +814,7 @@
 | Direction Matters: Learning Force Direction Enables Sim-to-Real Contact-Rich Manipulation | [link](https://arxiv.org/abs/2602.14174) | 📖 daily 2026-02-18 |
 | Dex4D: Task-Agnostic Point Track Policy for Sim-to-Real Dexterous Manipulation | [link](https://arxiv.org/abs/2602.15828) | ⚡ daily 2026-02-19 |
 | RoboGene: Boosting VLA Pre-training via Diversity-Driven Agentic Framework for Real-World Task Generation | [link](https://arxiv.org/abs/2602.16444) | ⚡ daily 2026-02-20 |
+| RobotZero: Learning Embodiment-Agnostic Action-Contact World Modeling from Human Videos | [link](https://arxiv.org/abs/2612.03019) | [世界模型] 🔧 daily 2026-12-03 |
 
 ### 觸覺
 
@@ -859,6 +863,7 @@
 | COMPASS: Bridging Agentic Reasoning and Dexterous Policies via Compiled Task Fields | [link](https://arxiv.org/abs/2611.37941) | 🎯 tactile \| 🔧 daily 2026-12-01 |
 | TouchMem: Improving Embodied Coding Agents with Tactile Memory | [link](https://arxiv.org/abs/2612.01109) | 🎯 tactile \| 🔧 daily 2026-12-02 |
 | TickTac: Long-Context Tactile Diffusion Policy | [link](https://arxiv.org/abs/2612.00926) | 🎯 tactile \| 🔧 daily 2026-12-02 |
+| UA-WAM: Unified Action Representation For World Action Model | [link](https://arxiv.org/abs/2612.03374) | 🎯 tactile \| 🔧 daily 2026-12-03 |
 
 ### 其他
 
