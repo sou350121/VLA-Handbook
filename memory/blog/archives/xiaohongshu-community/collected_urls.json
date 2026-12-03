@@ -300,7 +300,7 @@
     "https://www.xiaohongshu.com/explore/6a4d1a89000000000f03395d"
   ],
   "count": 298,
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-03",
   "runs": [
     {
       "date": "2026-04-17",
@@ -1356,13 +1356,13 @@
     }
   ],
   "public_source_count": 17,
-  "mixed_source_runs": [
+  "public_reference_runs": [
     {
       "date": "2026-11-29",
       "run_id": "community-20261129-public-01",
       "collected_at": "2026-12-02",
-      "scope": "mixed_public_and_xiaohongshu",
-      "scope_note": "本轮公开文章明确纳入30篇目标；XHS历史记录与未来周更排程保持各自口径",
+      "scope": "public_references_only",
+      "scope_note": "站外17篇仅作补充参考；小红书目标独立按原帖ID计数，当前13/30，仍缺17篇。",
       "added_public_source_ids": [
         "pub-20261129-14",
         "pub-20261129-15",
@@ -1383,12 +1383,12 @@
         "pub-20261129-30"
       ],
       "new_added": 17,
-      "xiaohongshu_total": 13,
       "public_total": 17,
-      "weekly_total": 30,
-      "target": 30,
-      "status": "complete",
-      "report": "2026-11-29-codex-weekly.md"
+      "status": "references_only",
+      "report": "2026-11-29-codex-weekly.md",
+      "counts_toward_xiaohongshu_target": false,
+      "xiaohongshu_total_at_capture": 13,
+      "correction_date": "2026-12-03"
     }
   ]
 }
