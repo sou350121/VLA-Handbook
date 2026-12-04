@@ -53,7 +53,7 @@
 
 > 上方保留人工导读与主题分组。本节列出本目录内全部 Git 已追踪 Markdown 文件，包含综述与索引，不含 README。按文件路径排序。
 
-**共 119 份文档。**
+**共 120 份文档。**
 
 - [3DROID：可渲染 3D Gaussian 機器人數據集與逐場景可靠性度量 (3DROID: A Renderable 3D Gaussian Dataset with Measured Per-Scene Reliability)](./3droid_a_renderable_3d_gaussian_dataset_with_measured_per_sc_dissection.md)
 - [生物物理線蟲神經環路作為視覺魯棒機器人操作的「任務無關動力學核心」 (A Biophysically Detailed C. elegans Circuit as a Task-Agnostic Dynamical Core for Visually Robust Robot Manipulation)](./a_biophysically_detailed_c_elegans_circuit_as_a_task_agnosti_dissection.md)
@@ -116,6 +116,7 @@
 - [人即人形：从主客体人类视频中零样本学习人形机器人控制 (Human-as-Humanoid: Enabling Zero-Shot Humanoid Learning from Ego-Exo Human Videos with Human-Aligned Embodiments)](./human_as_humanoid_enabling_zero_shot_humanoid_learning_from_dissection.md)
 - [HumanEgo：用几分钟人类第一视角视频零样本学出机器人操作策略 (HumanEgo: Zero-Shot Robot Learning from Minutes of Human Egocentric Videos)](./humanego_zero_shot_robot_learning_from_minutes_of_human_egoc_dissection.md)
 - [IGen: 从开放世界图像可扩展生成机器人学习数据 (IGen: Scalable Data Generation for Robot Learning from Open-World Images)](./igen_scalable_data_generation_for_robot_learning_from_open_w_dissection.md)
+- [模仿策略的失败发生在接触之间：从目标能力反推数据需求 (Imitation Policies Fail Between Contacts: From Target Capability to Data Requirements)](./imitation_policies_fail_between_contacts_from_target_capabil_dissection.md)
 - [生成式科学智能的“开源越线”模型：IntelliFold 2 (IntelliFold 2: Surpassing AlphaFold 3 via Architectural Refinement and Structural Consistency)](./intellifold_2_surpassing_alphafold3_structural_consistency_2026.md)
 - [Jim Fan 2025 机器人年度总结：三条硬教训（硬件 / 评测 / 路线）](./jim_fan_2025_robotics_lessons.md)
 - [Ken Goldberg：在 AI 时代重估传统机器人学 —— 数据质量、基础设施与“GOFE”回归](./ken_goldberg_data_quality_infrastructure.md)
