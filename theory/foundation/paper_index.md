@@ -662,6 +662,7 @@
 | MIKU: Training-Free Adaptation of Vision-Language-Action Models via Retrieval-Augmented Flow Steering | [link](https://arxiv.org/abs/2612.00519) | [VLA后训] 🔧 daily 2026-12-02 |
 | LongContextVLA: Scaling Robot Memory to Hundreds of Images via Reasoning | [link](https://arxiv.org/abs/2612.03534) | 🔧 daily 2026-12-03 |
 | Scaling Gain Estimator: Learning to Allocate Test-Time Compute Dynamically for Vision-Language-Action Models | [link](https://arxiv.org/abs/2612.02941) | 🔧 daily 2026-12-03 |
+| JPT-Pruner: Joint Patch-Token Pruning for Vision-Language-Action Models | [link](https://tldr.takara.ai/p/2612.05108) | [VLA后训] 🔧 daily 2026-12-04 |
 
 ### 動作生成
 
@@ -760,6 +761,8 @@
 | DriftWAM: Faster World-Action Models via Action-Aware Video Drifting | [link](https://tldr.takara.ai/p/2611.33797) | [VLA后训] 🔧 daily 2026-11-27 |
 | The Geometry of Flow-Matching Uncertainty: A Cost-free Uncertainty Proxy and Its Application in Flow-based VLA Failure Detection | [link](https://arxiv.org/abs/2607.27933) | 🔧 daily 2026-12-01 |
 | A Policy That Has Never Seen Its Robot: Action Fields for Visuomotor Imitation | [link](https://arxiv.org/abs/2612.01430) | 🔧 daily 2026-12-02 |
+| CrossWAM: Imagine, Execute, Refine for Zero-Shot Cross-Embodiment Manipulation | [link](https://arxiv.org/abs/2612.05268) | 🔧 daily 2026-12-04 |
+| Dual-Channel Human Intervention Learning and Variable Residual Authority for Frozen-VLA Residual RL | [link](https://arxiv.org/abs/2612.05206) | [RL] 🔧 daily 2026-12-04 |
 
 ### 數據
 
@@ -864,6 +867,7 @@
 | TouchMem: Improving Embodied Coding Agents with Tactile Memory | [link](https://arxiv.org/abs/2612.01109) | 🎯 tactile \| 🔧 daily 2026-12-02 |
 | TickTac: Long-Context Tactile Diffusion Policy | [link](https://arxiv.org/abs/2612.00926) | 🎯 tactile \| 🔧 daily 2026-12-02 |
 | UA-WAM: Unified Action Representation For World Action Model | [link](https://arxiv.org/abs/2612.03374) | 🎯 tactile \| 🔧 daily 2026-12-03 |
+| Act with Sight, Verify by Touch: Adapting VLAs to Object Insertion via Tactile Memory Retrieval | [link](https://arxiv.org/abs/2612.05625) | 🎯 tactile \| 🔧 daily 2026-12-04 |
 
 ### 其他
 
@@ -890,3 +894,4 @@
 | TOPS: Reshaping Flow Source and Transport for Multi-Task Robot Manipulation | [link](https://arxiv.org/abs/2610.36694) | 🔧 daily 2026-10-28 |
 | DRIFT: A Residual Flow Adapter for Decoding Continuous Outputs in Vision-Language Models | [link](https://arxiv.org/abs/2606.05758) | [VLA后训] 🔧 daily 2026-10-29 |
 | EgoGeneralist: Unifying Egocentric Action-Video Tasks through Video-Native Modeling | [link](https://tldr.takara.ai/p/2611.08477) | [世界模型] 📖 daily 2026-11-07 |
+| InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning | [link](https://arxiv.org/abs/2612.04415) | [RL] 🔧 daily 2026-12-04 |
