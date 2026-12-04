@@ -1,6 +1,6 @@
 # Benchmark Tracker
 
-> ⚙️ 自动生成 · 投影自 pulsar-web `vla-sota-tracker.json` · 数据日期 `2026-11-27` · last_checked `2026-12-03` · 783 entries / 6 benchmarks
+> ⚙️ 自动生成 · 投影自 pulsar-web `vla-sota-tracker.json` · 数据日期 `2026-12-04` · last_checked `2026-12-04` · 803 entries / 6 benchmarks
 > 每日刷新（`maintenance/build-benchmark-tracker.py`）· 数据源 evosota + paper extraction。
 > 本文件为 JSON 的整体投影，非手工追加——勿手动编辑（改动会被下次重生覆盖）。
 
@@ -281,6 +281,13 @@
 | 2026-11-27 | NS-VLA | CALVIN/ABC-D | 4.56 | AtomicVLA +0.29 | 2603.09542 |
 | 2026-11-27 | HiMoE-VLA | CALVIN/D-D | 4.49 | Flower VLA +0.14 | 2512.05693 |
 | 2026-11-27 | MCIL | CALVIN/D-D | 1.82 | — | 2005.07648 |
+| 2026-12-04 | Xiaomi-Robotics-0 | CALVIN/ABCD-D | 4.8 | Flower VLA +0.13 | 2602.12684 |
+| 2026-12-04 | MMaDA-VLA | CALVIN/ABC-D | 4.78 | Xiaomi-Robotics-0 +0.03 | 2603.25406 |
+| 2026-12-04 | EDAR | CALVIN/ABCD-D | 4.75 | NIAF +0.09 | 2607.11427 |
+| 2026-12-04 | AVA-VLA | CALVIN/ABC-D | 4.65 | NIAF +0.18 | 2511.18960 |
+| 2026-12-04 | NS-VLA | CALVIN/ABC-D | 4.56 | AtomicVLA +0.29 | 2603.09542 |
+| 2026-12-04 | HiMoE-VLA | CALVIN/D-D | 4.49 | Flower VLA +0.14 | 2512.05693 |
+| 2026-12-04 | MCIL | CALVIN/D-D | 1.82 | — | 2005.07648 |
 
 ## LIBERO
 
@@ -412,6 +419,9 @@
 | 2026-11-27 | LaST-R1 | LIBERO/standard-opensource | 99.8 | HABILIS Brain 0 +0.20 | 2604.28192 |
 | 2026-11-27 | PDRVLA | LIBERO/standard-closed | 99.3 | FutureDuet +0.10 | 2610.37381 |
 | 2026-11-27 | PLD | LIBERO/non-standard | 99.17 | NS-VLA +0.57 | 2511.00091 |
+| 2026-12-04 | LaST-R1 | LIBERO/standard-opensource | 99.8 | HABILIS Brain 0 +0.20 | 2604.28192 |
+| 2026-12-04 | PDRVLA | LIBERO/standard-closed | 99.3 | FutureDuet +0.10 | 2610.37381 |
+| 2026-12-04 | PLD | LIBERO/non-standard | 99.17 | NS-VLA +0.57 | 2511.00091 |
 
 ## LIBERO Plus
 
@@ -539,6 +549,9 @@
 | 2026-11-27 | Phoenix-MWA | LIBERO Plus/standard-opensource | 94.6 | PICA-WAM +1.30 | Phoenix-pages |
 | 2026-11-27 | Qwen-RobotManip | LIBERO Plus/standard-closed | 91.4 | PDRVLA +1.50 | 2606.17846 |
 | 2026-11-27 | CorridorVLA | LIBERO Plus/non-standard | 83.21 | NS-VLA +3.81 | 2604.21241 |
+| 2026-12-04 | Phoenix-MWA | LIBERO Plus/standard-opensource | 94.6 | PICA-WAM +1.30 | Phoenix-pages |
+| 2026-12-04 | Qwen-RobotManip | LIBERO Plus/standard-closed | 91.4 | PDRVLA +1.50 | 2606.17846 |
+| 2026-12-04 | CorridorVLA | LIBERO Plus/non-standard | 83.21 | NS-VLA +3.81 | 2604.21241 |
 
 ## MetaWorld
 
@@ -649,6 +662,9 @@
 | 2026-11-27 | Evo-World | MetaWorld/standard-opensource | 91.1 | FabriVLA +1.10 | 2610.12936 |
 | 2026-11-27 | MPI | MetaWorld/non-standard | 86.0 | iRe-VLA +3.00 | 2406.00439 |
 | 2026-11-27 | ALAM | MetaWorld/standard-closed | 85.0 | EDAR +4.50 | 2605.10819 |
+| 2026-12-04 | Evo-World | MetaWorld/standard-opensource | 91.1 | FabriVLA +1.10 | 2610.12936 |
+| 2026-12-04 | MPI | MetaWorld/non-standard | 86.0 | iRe-VLA +3.00 | 2406.00439 |
+| 2026-12-04 | ALAM | MetaWorld/standard-closed | 85.0 | EDAR +4.50 | 2605.10819 |
 
 ## RoboCasa-GR1-Tabletop
 
@@ -741,6 +757,8 @@
 | 2026-11-20 | Phoenix-MWA | RoboCasa-GR1-Tabletop/standard-opensource | 82.7 | Light-O1 +3.40 | Phoenix-pages |
 | 2026-11-27 | WorldBridge | RoboCasa-GR1-Tabletop/standard-closed | 82.8 | CF-WAM +0.30 | 2610.40748 |
 | 2026-11-27 | Phoenix-MWA | RoboCasa-GR1-Tabletop/standard-opensource | 82.7 | Light-O1 +3.40 | Phoenix-pages |
+| 2026-12-04 | WorldBridge | RoboCasa-GR1-Tabletop/standard-closed | 82.8 | CF-WAM +0.30 | 2610.40748 |
+| 2026-12-04 | Phoenix-MWA | RoboCasa-GR1-Tabletop/standard-opensource | 82.7 | Light-O1 +3.40 | Phoenix-pages |
 
 ## RoboChallenge
 
@@ -816,3 +834,5 @@
 | 2026-11-20 | StarVLA-alpha | RoboChallenge/non-standard | 54.5 | — | 2604.11757 |
 | 2026-11-27 | DM0 | RoboChallenge/standard-opensource | 72.25 | Giga-Brain-0.1 +3.91 | DM0_Tech_Report |
 | 2026-11-27 | StarVLA-alpha | RoboChallenge/non-standard | 54.5 | — | 2604.11757 |
+| 2026-12-04 | DM0 | RoboChallenge/standard-opensource | 72.25 | Giga-Brain-0.1 +3.91 | DM0_Tech_Report |
+| 2026-12-04 | StarVLA-alpha | RoboChallenge/non-standard | 54.5 | — | 2604.11757 |
