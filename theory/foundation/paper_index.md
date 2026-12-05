@@ -763,6 +763,7 @@
 | A Policy That Has Never Seen Its Robot: Action Fields for Visuomotor Imitation | [link](https://arxiv.org/abs/2612.01430) | 🔧 daily 2026-12-02 |
 | CrossWAM: Imagine, Execute, Refine for Zero-Shot Cross-Embodiment Manipulation | [link](https://arxiv.org/abs/2612.05268) | 🔧 daily 2026-12-04 |
 | Dual-Channel Human Intervention Learning and Variable Residual Authority for Frozen-VLA Residual RL | [link](https://arxiv.org/abs/2612.05206) | [RL] 🔧 daily 2026-12-04 |
+| Continual Imitation Learning in World Action Models: Understanding Forgetting Across Modules | [link](https://tldr.takara.ai/p/2612.04886) | 📖 daily 2026-12-05 |
 
 ### 數據
 
