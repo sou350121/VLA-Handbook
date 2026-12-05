@@ -68,7 +68,7 @@
 
 > 上方保留人工导读与主题分组。本节列出本目录内全部 Git 已追踪 Markdown 文件，包含综述与索引，不含 README。按文件路径排序。
 
-**共 24 份文档。**
+**共 25 份文档。**
 
 - [3D 优先：从 VGA 和 Spark 2.0 看具身智能的下一个表征革命](./3d_first_principle_vga_spark_embodied_representation_revolution.md)
 - [ArtPro: 基于运动提议自适应整合的关节物体自监督重建 (ArtPro: Self-Supervised Articulated Object Reconstruction with Adaptive Integration of Mobility Proposals)](./artpro_self_supervised_articulated_object_reconstruction_wit_dissection.md)
@@ -80,6 +80,7 @@
 - [EgoDemoGen: 第一人称视角演示生成用于机器人操作中的视角泛化 (EgoDemoGen: Egocentric Demonstration Generation for Viewpoint Generalization in Robotic Manipulation)](./egodemogen_egocentric_demonstration_generation_for_viewpoint_dissection.md)
 - [Fast-FoundationStereo：把基础立体匹配压到实时的零样本双目深度模型 (Fast-FoundationStereo: Real-Time Zero-Shot Stereo Matching)](./fast_foundation_stereo_real_time_zero_shot_stereo_matching_2026.md)
 - [指尖视觉感知的灵巧操作 (FingerViP: Learning Real-World Dexterous Manipulation with Fingertip Visual Perception)](./fingervip_learning_real_world_dexterous_manipulation_with_fi_dissection.md)
+- [让未来变化监督当前感知：FWC-WAM 论文拆解 (FWC-WAM: Learning Action-Relevant Perception from Future World Changes)](./fwc_wam_learning_action_relevant_perception_from_future_worl_dissection.md)
 - [语言如何“改写”视觉：从「香蕉是黄色的」到 VLA 的工程启示 (How Language Shapes Vision: From “Bananas Are Yellow” to VLA)](./language_shapes_perception.md)
 - [Look, Zoom, Understand: The Robotic Eyeball for Embodied Perception (EyeVLA)](./look_zoom_understand_the_robotic_eyeball_for_embodied_percep_dissection.md)
 - [多模态模型基础 (Multimodal Models)](./multimodal_models.md)
