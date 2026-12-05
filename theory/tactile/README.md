@@ -74,8 +74,9 @@
 
 > 上方保留人工导读与主题分组。本节列出本目录内全部 Git 已追踪 Markdown 文件，包含综述与索引，不含 README。按文件路径排序。
 
-**共 75 份文档。**
+**共 76 份文档。**
 
+- [用视觉行动、用触觉校验：Tacmi 给预训练 VLA 外挂触觉记忆](./act_with_sight_verify_by_touch_adapting_vlas_to_object_inser_dissection.md)
 - [主动触觉探索用于刚体姿态与形状估计 (Active Tactile Exploration for Rigid Body Pose and Shape Estimation)](./active_tactile_exploration_for_rigid_body_pose_and_shape_est_dissection.md)
 - [Active Tactile Exploration：仅触觉的刚体位姿+形状估计 (Active Tactile Exploration for Rigid Body Pose and Shape Estimation)](./active_tactile_exploration_rigid_body_pose_shape_eig_2026.md)
 - [敏捷触觉世界动作模型：把触觉世界模型压进 ~10ms 推理 (Agile-WAM: An Agile Tactile World Action Model for Contact-Rich Robot Control)](./agile_wam_an_agile_tactile_world_action_model_for_contact_ri_dissection.md)
