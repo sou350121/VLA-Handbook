@@ -869,6 +869,7 @@
 | TickTac: Long-Context Tactile Diffusion Policy | [link](https://arxiv.org/abs/2612.00926) | 🎯 tactile \| 🔧 daily 2026-12-02 |
 | UA-WAM: Unified Action Representation For World Action Model | [link](https://arxiv.org/abs/2612.03374) | 🎯 tactile \| 🔧 daily 2026-12-03 |
 | Act with Sight, Verify by Touch: Adapting VLAs to Object Insertion via Tactile Memory Retrieval | [link](https://arxiv.org/abs/2612.05625) | 🎯 tactile \| 🔧 daily 2026-12-04 |
+| Learning Task Completion: Unified Training for VLA and Egocentric Video | [link](https://tldr.takara.ai/p/2612.05789) | 🎯 tactile \| 🔧 daily 2026-12-06 |
 
 ### 其他
 
