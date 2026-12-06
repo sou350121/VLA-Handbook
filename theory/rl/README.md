@@ -71,7 +71,7 @@
 
 > 上方保留人工导读与主题分组。本节列出本目录内全部 Git 已追踪 Markdown 文件，包含综述与索引，不含 README。按文件路径排序。
 
-**共 46 份文档。**
+**共 47 份文档。**
 
 - [AlphaNIST：从二值任务奖励中涌现的装配技能 (AlphaNIST: Emergent Assembly Skills from Binary Task Rewards)](./alphanist_emergent_assembly_skills_from_binary_task_rewards_dissection.md)
 - [超越示教：面向 VLA 的强化学习仿真—真实协同训练 (Beyond Imitation: Reinforcement Learning-Based Sim-Real Co-Training for VLA Models)](./beyond_imitation_reinforcement_learning_based_sim_real_co_tr_dissection.md)
@@ -80,6 +80,7 @@
 - [D-VLA：高并发分布式异步强化学习框架 (D-VLA: A High-Concurrency Distributed Asynchronous Reinforcement Learning Framework for Vision-Language-Action Models)](./d_vla_a_high_concurrency_distributed_asynchronous_reinforcem_dissection.md)
 - [DenseReward：通过失败合成实现密集奖励学习 (DenseReward: Dense Reward Learning via Failure Synthesis for Robotic Manipulation)](./densereward_dense_reward_learning_via_failure_synthesis_for_dissection.md)
 - [基于漂移的策略优化：面向在线机器人控制的单步原生策略学习 (Drift-Based Policy Optimization: Native One-Step Policy Learning for Online Robot Control)](./drift_based_policy_optimization_native_one_step_policy_learn_dissection.md)
+- [冻结 VLA 的残差 RL：双通道人类干预与可变残差权限（Dual-Channel Human Intervention Learning and Variable Residual Authority for Frozen-VLA Residual RL）](./dual_channel_human_intervention_learning_and_variable_residu_dissection.md)
 - [Evo-RL：在低成本机械臂上把 π\*0.6 / RECAP 真机 RL 跑成可复现工程 (Evo-RL for Open Real-World RL on SO101 and Beyond)](./evo_rl_open_real_world_rl_recap_pistar06_so101_2026.md)
 - [ForceRFT：以力引导残差强化学习精修 VLA 动作 (ForceRFT: Refining VLA Actions through Force-Guided Residual Reinforcement Learning)](./forcerft_refining_vla_actions_through_force_guided_residual_dissection.md)
 - [GR-RL 模型解剖 (Dissecting GR-RL)](./gr_rl_dissection.md)
