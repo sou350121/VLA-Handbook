@@ -96,7 +96,7 @@
 
 > 上方保留人工导读与主题分组。本节列出本目录内全部 Git 已追踪 Markdown 文件，包含综述与索引，不含 README。按文件路径排序。
 
-**共 84 份文档。**
+**共 85 份文档。**
 
 - [分层时空动作分词器：上下文模仿学习的新范式 (HiST-AT: A Hierarchical Spatiotemporal Action Tokenizer for In-Context Imitation Learning)](./a_hierarchical_spatiotemporal_action_tokenizer_for_in_contex_dissection.md)
 - [弹性视觉智能体的架构模式语言 (A Pattern Language for Resilient Visual Agents)](./a_pattern_language_for_resilient_visual_agents_dissection.md)
@@ -166,6 +166,7 @@
 - [SOMA：通过记忆增强与策略编排实现 VLA 鲁棒性 (SOMA: Strategic Orchestration and Memory-Augmented System for VLA Robustness via In-Context Adaptation)](./soma_strategic_orchestration_and_memory_augmented_system_for_dissection.md)
 - [TAIL-Safe：面向模仿学习策略的任务无关安全监控框架](./tail_safe_task_agnostic_safety_monitoring_for_imitation_lear_dissection.md)
 - [Tex3D: 通过对抗性 3D 纹理将物体变为 VLA 模型的攻击表面 (Tex3D: Objects as Attack Surfaces via Adversarial 3D Textures for Vision-Language-Action Models)](./tex3d_objects_as_attack_surfaces_via_adversarial_3d_textures_dissection.md)
+- [少想一点，做得更好：面向 VLA 的自适应推理 (Think Less, Act Better: Adaptive Reasoning for Vision-Language-Action Models)](./think_less_act_better_adaptive_reasoning_for_vision_language_dissection.md)
 - [具身任务规划的视觉语言基础模型：Thinker (Thinker: A Vision-Language Foundation Model for Embodied Intelligence)](./thinker_vlm_embodied_intelligence_2026.md)
 - [用文字和图像思考：长程机器人操作的交错视觉-语言推理轨迹 (Thinking in Text and Images: Interleaved Vision-Language Reasoning Traces for Long-Horizon Robot Manipulation)](./thinking_in_text_and_images_interleaved_vision_language_reas_dissection.md)
 - [ThinkWorld：用世界想象强化动力学链推理（ThinkWorld: World Imagination Reinforces Chain-of-Dynamics Reasoning）](./thinkworld_world_imagination_reinforces_chain_of_dynamics_re_dissection.md)
