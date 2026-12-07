@@ -663,6 +663,9 @@
 | LongContextVLA: Scaling Robot Memory to Hundreds of Images via Reasoning | [link](https://arxiv.org/abs/2612.03534) | 🔧 daily 2026-12-03 |
 | Scaling Gain Estimator: Learning to Allocate Test-Time Compute Dynamically for Vision-Language-Action Models | [link](https://arxiv.org/abs/2612.02941) | 🔧 daily 2026-12-03 |
 | JPT-Pruner: Joint Patch-Token Pruning for Vision-Language-Action Models | [link](https://tldr.takara.ai/p/2612.05108) | [VLA后训] 🔧 daily 2026-12-04 |
+| Sight-RLT: Control-Oriented RL Tokens from Vision-Language-Action Models | [link](https://arxiv.org/abs/2612.07033) | [RL] 🔧 daily 2026-12-07 |
+| GRACE-VLA: Geometry-Guided Rapid and Adaptive Contact-Aware Execution for Flow-Matching Vision-Language-Action Models | [link](https://arxiv.org/abs/2612.06802) | [VLA后训] 🔧 daily 2026-12-07 |
+| ${\Psi}_{0.1}$: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation | [link](https://arxiv.org/abs/2612.06431) | [世界模型] 🔧 daily 2026-12-07 |
 
 ### 動作生成
 
@@ -764,6 +767,7 @@
 | CrossWAM: Imagine, Execute, Refine for Zero-Shot Cross-Embodiment Manipulation | [link](https://arxiv.org/abs/2612.05268) | 🔧 daily 2026-12-04 |
 | Dual-Channel Human Intervention Learning and Variable Residual Authority for Frozen-VLA Residual RL | [link](https://arxiv.org/abs/2612.05206) | [RL] 🔧 daily 2026-12-04 |
 | Continual Imitation Learning in World Action Models: Understanding Forgetting Across Modules | [link](https://tldr.takara.ai/p/2612.04886) | 📖 daily 2026-12-05 |
+| CoRGI: Collision-Aware VLA Replanning via Adaptive Guidance and Tail-to-Latent Initialization | [link](https://arxiv.org/abs/2612.06850) | 🔧 daily 2026-12-07 |
 
 ### 數據
 
@@ -870,6 +874,7 @@
 | UA-WAM: Unified Action Representation For World Action Model | [link](https://arxiv.org/abs/2612.03374) | 🎯 tactile \| 🔧 daily 2026-12-03 |
 | Act with Sight, Verify by Touch: Adapting VLAs to Object Insertion via Tactile Memory Retrieval | [link](https://arxiv.org/abs/2612.05625) | 🎯 tactile \| 🔧 daily 2026-12-04 |
 | Learning Task Completion: Unified Training for VLA and Egocentric Video | [link](https://tldr.takara.ai/p/2612.05789) | 🎯 tactile \| 🔧 daily 2026-12-06 |
+| TRACE: Tracking Intra- and Inter-Chunk Evolution via Action-to-Action Attention for VLA Failure Detection | [link](https://arxiv.org/abs/2612.06941) | 🎯 tactile \| 🔧 daily 2026-12-07 |
 
 ### 其他
 
