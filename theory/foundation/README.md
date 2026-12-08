@@ -96,13 +96,14 @@
 
 > 上方保留人工导读与主题分组。本节列出本目录内全部 Git 已追踪 Markdown 文件，包含综述与索引，不含 README。按文件路径排序。
 
-**共 95 份文档。**
+**共 96 份文档。**
 
 - [动作-效应记忆预训练用于机器人操作 (Action-Effect Memory Pretraining for Robot Manipulation)](./action_effect_memory_pretraining_for_robot_manipulation_dissection.md)
 - [动作 QFormer：动作监督下的结构化表征塑造 (Action QFormer: Structured Representation Shaping under Action Supervision in Vision-Language-Action Models)](./action_qformer_structured_representation_shaping_under_actio_dissection.md)
 - [主动式真实世界因子评估框架 (Active Real-World Factor-Based Evaluation for Generalist Robot Policies)](./active_real_world_factor_based_evaluation_for_generalist_rob_dissection.md)
 - [Agentic Real2Sim：用视觉语言代理将真实机器人交互转化为可仿真数字孪生](./agentic_real2sim_physics_based_world_modeling_with_vision_la_dissection.md)
 - [行为模式发现：微调多模态生成策略时防止模式坍塌 (Behavioral Mode Discovery for Fine-tuning Multimodal Generative Policies)](./behavioral_mode_discovery_for_fine_tuning_multimodal_generat_dissection.md)
+- [BennuFork：把算力搬到开发期，用 Agent 分叉换出无 LLM 的机器人策略](./bennufork_scaling_agent_forks_at_development_time_for_llm_fr_dissection.md)
 - [CLAMP: 3D 多视图对比预训练用于机器人操作 (Contrastive Learning for 3D Multi-View Action-Conditioned Robotic Manipulation Pretraining)](./clamp_contrastive_learning_for_3d_multi_view_action_conditio_dissection.md)
 - [联合训练 (Co-training)](./co_training.md)
 - [CrossVLA: 跨范式后训练与推理优化 (Cross-Paradigm Post-Training and Inference Optimization for Vision-Language-Action Models)](./crossvla_cross_paradigm_post_training_and_inference_optimiza_dissection.md)
