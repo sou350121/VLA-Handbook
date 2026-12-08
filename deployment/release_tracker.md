@@ -298,3 +298,6 @@
 | 2026-12-01 | Skild AI | product | Skild AI 发布博客，介绍其将智能体编写的机器人代码运行在 OpenShell 沙箱中，通过预先设定的文件、网络和硬件访问策略来限制代码权限。 | 🔧 | news | https://www.skild.ai/blogs/openshell |
 | 2026-12-02 | Boston Dynamics | product | Boston Dynamics宣布其Stretch机器人在商业客户站点累计自主卸货超过5000万箱，客户包括DHL、Gap Inc.、Otto Group、NFI、Arvato、Maersk、Asics等。 | ⚡ | news | https://bostondynamics.com/news/boston-dynamics-stretch-robots-have-autonomously-unloaded-50-million-boxes/?trk=public_post_comment-text |
 | 2026-11-30 | Xpeng Robotics | product | 小鹏同步推出机器人生态开放平台，将能力包下载、个性化调整、新技能开发与验证上岗连接起来，支持合作伙伴围绕具体业务开发应用，并计划探索Token订阅与场景服务。 | 🔧 | news | https://www.xiaopeng.com/news/company_news/5628.html |
+| 2026-12-07 | NVIDIA Robotics | product | NVIDIA在NeurIPS展示面向人形机器人多步操作、可跨机器人本体适配的开放世界动作模型GR00T 2，并称其将很快上线Hugging Face。 | ⚡ | news | https://blogs.nvidia.com/blog/neurips-open-models-research/?nvid=nv-cwmfg-950246 |
+| 2026-12-08 | Xpeng Robotics | product | 小鹏在司庆报道中重申规划：预计2027年1月IRON进入硬件量产阶段，第一季度以导购身份进入部分门店实习，第二季度正式对外发布，2027年下半年全球上市。 | ⚡ | news | https://www.xiaopeng.com/news/company_news/5632.html |
+| 2026-12-01 | Xpeng Robotics | product | 11月交付公告回顾：IRON在第八届小鹏科技日登台演讲并与超2000名观众现场自由交流互动、全程无遥控操作，随后在广州车展正式“上岗”承担迎宾接待、展区导览与车辆讲解。 | 🔧 | news | https://www.xiaopeng.com/news/company_news/5629.html |
