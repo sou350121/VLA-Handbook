@@ -802,6 +802,7 @@
 | EgoX: Egocentric Cross-Embodiment Manipulation with Embodiment Dreaming | [link](https://tldr.takara.ai/p/2611.16728) | 🔧 daily 2026-11-14 |
 | RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation | [link](https://arxiv.org/abs/2611.32016) | [RL] 🔧 daily 2026-11-25 |
 | Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning | [link](https://arxiv.org/abs/2612.02557) | [RL] 🔧 daily 2026-12-03 |
+| EmbodiX: Robot morphology bridges task intent and robot-native action for embodied intelligence | [link](https://arxiv.org/abs/2612.07456) | 🔧 daily 2026-12-08 |
 
 ### 部署
 
