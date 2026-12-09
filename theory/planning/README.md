@@ -96,7 +96,7 @@
 
 > 上方保留人工导读与主题分组。本节列出本目录内全部 Git 已追踪 Markdown 文件，包含综述与索引，不含 README。按文件路径排序。
 
-**共 85 份文档。**
+**共 86 份文档。**
 
 - [分层时空动作分词器：上下文模仿学习的新范式 (HiST-AT: A Hierarchical Spatiotemporal Action Tokenizer for In-Context Imitation Learning)](./a_hierarchical_spatiotemporal_action_tokenizer_for_in_contex_dissection.md)
 - [弹性视觉智能体的架构模式语言 (A Pattern Language for Resilient Visual Agents)](./a_pattern_language_for_resilient_visual_agents_dissection.md)
@@ -153,6 +153,7 @@
 - [PACE：把任务进度内化为可条件执行的 VLA（PACE: Progress Actively-internalized Conditioning Execution for Long-horizon Manipulation）](./pace_progress_actively_internalized_conditioning_execution_f_dissection.md)
 - [PRTS：基于对比表示的基元推理与任务系统 (PRTS: A Primitive Reasoning and Tasking System via Contrastive Representations)](./prts_a_primitive_reasoning_and_tasking_system_via_contrastiv_dissection.md)
 - [RACaP：把「写代码」搬到演化期，运行时只调冻结的 Policy API (RACaP: Agentic Reasoning, Acting, and Coding as Policies for Evolvable Robot Learning)](./racap_agentic_reasoning_acting_and_coding_as_policies_for_ev_dissection.md)
+- [RAEM：检索感知的情景记忆与 hindsight 信用分配（RAEM: Retrieval-Aware Episodic Memory with Hindsight Credit Assignment for Long-Horizon Robotic Manipulation）](./raem_retrieval_aware_episodic_memory_with_hindsight_credit_a_dissection.md)
 - [RAM：給 VLM 外掛一本可檢索的「三維物體知識庫」 (Retrieval-Augmented Manipulation: VLM Spatial Awareness for Object-Centric Robot Manipulation)](./ram_dissection.md)
 - [检索锚定的鲁棒策略微调：RARA 把“相关预训练经验”变成表征锚点 (RARA: Robust Policy Fine-Tuning through Retrieval-Anchored Representation Alignment for Robotic Manipulation)](./rara_robust_policy_fine_tuning_through_retrieval_anchored_re_dissection.md)
 - [REMAC：自反思与自进化的多智能体协作长程机器人操作 (Self-Reflective and Self-Evolving Multi-Agent Collaboration for Long-Horizon Robot Manipulation)](./remac_self_reflective_and_self_evolving_multi_agent_collabor_dissection.md)
