@@ -301,3 +301,4 @@
 | 2026-12-07 | NVIDIA Robotics | product | NVIDIA在NeurIPS展示面向人形机器人多步操作、可跨机器人本体适配的开放世界动作模型GR00T 2，并称其将很快上线Hugging Face。 | ⚡ | news | https://blogs.nvidia.com/blog/neurips-open-models-research/?nvid=nv-cwmfg-950246 |
 | 2026-12-08 | Xpeng Robotics | product | 小鹏在司庆报道中重申规划：预计2027年1月IRON进入硬件量产阶段，第一季度以导购身份进入部分门店实习，第二季度正式对外发布，2027年下半年全球上市。 | ⚡ | news | https://www.xiaopeng.com/news/company_news/5632.html |
 | 2026-12-01 | Xpeng Robotics | product | 11月交付公告回顾：IRON在第八届小鹏科技日登台演讲并与超2000名观众现场自由交流互动、全程无遥控操作，随后在广州车展正式“上岗”承担迎宾接待、展区导览与车辆讲解。 | 🔧 | news | https://www.xiaopeng.com/news/company_news/5629.html |
+| 2026-12-08 | Boston Dynamics | product | Boston Dynamics发布Visual Vibration Inspection视觉振动检测功能，帮助维护团队识别需要进一步检查的细微机械运动。 | 🔧 | news | https://bostondynamics.com/blog/introducing-visual-vibration-inspection/ |
