@@ -96,8 +96,9 @@
 
 > 上方保留人工导读与主题分组。本节列出本目录内全部 Git 已追踪 Markdown 文件，包含综述与索引，不含 README。按文件路径排序。
 
-**共 96 份文档。**
+**共 97 份文档。**
 
+- [ABot-World-0.5：用规模化交互数据换“可依赖的物理后果” (ABot-World-0.5: Reliable Physical Intelligence via Scaling)](./abot_world_05_reliable_physical_intelligence_via_scaling_dissection.md)
 - [动作-效应记忆预训练用于机器人操作 (Action-Effect Memory Pretraining for Robot Manipulation)](./action_effect_memory_pretraining_for_robot_manipulation_dissection.md)
 - [动作 QFormer：动作监督下的结构化表征塑造 (Action QFormer: Structured Representation Shaping under Action Supervision in Vision-Language-Action Models)](./action_qformer_structured_representation_shaping_under_actio_dissection.md)
 - [主动式真实世界因子评估框架 (Active Real-World Factor-Based Evaluation for Generalist Robot Policies)](./active_real_world_factor_based_evaluation_for_generalist_rob_dissection.md)
