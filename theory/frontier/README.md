@@ -53,7 +53,7 @@
 
 > 上方保留人工导读与主题分组。本节列出本目录内全部 Git 已追踪 Markdown 文件，包含综述与索引，不含 README。按文件路径排序。
 
-**共 125 份文档。**
+**共 126 份文档。**
 
 - [3DROID：可渲染 3D Gaussian 機器人數據集與逐場景可靠性度量 (3DROID: A Renderable 3D Gaussian Dataset with Measured Per-Scene Reliability)](./3droid_a_renderable_3d_gaussian_dataset_with_measured_per_sc_dissection.md)
 - [生物物理線蟲神經環路作為視覺魯棒機器人操作的「任務無關動力學核心」 (A Biophysically Detailed C. elegans Circuit as a Task-Agnostic Dynamical Core for Visually Robust Robot Manipulation)](./a_biophysically_detailed_c_elegans_circuit_as_a_task_agnosti_dissection.md)
@@ -128,6 +128,7 @@
 - [LIFD：以锚定扩散构建 3D 感知场景记忆的操作策略 (LIFD: Anchored Diffusion for 3D-Aware Scene Memory in Robotic Manipulation)](./lifd_anchored_diffusion_for_3d_aware_scene_memory_in_robotic_dissection.md)
 - [LiteReality-Agent：把 3D 重建变成一个「写代码」的 Agentic 系统 (LiteReality-Agent: An Agentic System for Interactable 3D Indoor Scene Reconstruction)](./litereality_agent_an_agentic_system_for_interactable_3d_indo_dissection.md)
 - [通过聚焦池化实现视觉运动策略的局部视觉特征聚合 (Localized Visual Feature Aggregation via Focus Pooling for Visuomotor Policies)](./localized_visual_feature_aggregation_via_focus_pooling_for_v_dissection.md)
+- [Loss 下降、机器人却拿错碗：具身先验让编码 Agent 做终身机器人学习 (Loss Goes Down, the Robot Picks the Wrong Bowl: Embodied Priors Make Coding Agents Lifelong Robot Learners)](./loss_goes_down_the_robot_picks_the_wrong_bowl_embodied_prior_dissection.md)
 - [把历史写进权重：流式视频的长期记忆内化 (Memory as Weights: Internalizing Long-Term History for Streaming Videos)](./memory_as_weights_internalizing_long_term_history_for_stream_dissection.md)
 - [前史记忆：人形 Loco-Manipulation 的对象事件关键帧记忆 (Memory before Goal: Role of Pre-History Memory for Humanoid Loco-Manipulation)](./memory_before_goal_role_of_pre_history_memory_for_humanoid_l_dissection.md)
 - [免整理记忆：为机器人策略学习多流潜在记忆 (Memory Without Curation: Learning Multi-Stream Latent Memory for Robot Policies)](./memory_without_curation_learning_multi_stream_latent_memory_dissection.md)
