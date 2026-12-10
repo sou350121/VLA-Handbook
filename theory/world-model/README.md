@@ -90,7 +90,7 @@
 
 > 上方保留人工导读与主题分组。本节列出本目录内全部 Git 已追踪 Markdown 文件，包含综述与索引，不含 README。按文件路径排序。
 
-**共 114 份文档。**
+**共 115 份文档。**
 
 - [AcceRL：面向 VLA 的分布式异步强化学习与世界模型框架 (AcceRL: A Distributed Asynchronous Reinforcement Learning and World Model Framework for Vision-Language-Action Models)](./accerl_a_distributed_asynchronous_reinforcement_learning_and_dissection.md)
 - [AeroAct: 动作中心世界-动作模型用于语言条件四旋翼飞行 (AeroAct: Action-Centered World-Action Models for Language-Conditioned Quadrotor Flight)](./aeroact_action_centered_world_action_models_for_language_con_dissection.md)
@@ -126,6 +126,7 @@
 - [GigaBrain-0.5M\*：世界模型原生的 VLA 自我进化范式 (GigaBrain-0.5M\*: World Model-Based RL for VLA)](./gigabrain_0_5m_star_world_model_based_rl_ramp_2026.md)
 - [GlanceWAM：稀疏测试时想象用于世界-动作模型 (GlanceWAM: Sparse Test-Time Imagination for World-Action Models)](./glancewam_sparse_test_time_imagination_for_world_action_mode_dissection.md)
 - [Goal-VLA：图像生成式 VLM 作为物体中心世界模型赋能零样本机器人操作 (Goal-VLA: Image-Generative VLMs as Object-Centric World Models Empowering Zero-shot Robot Manipulation)](./goal_vla_image_generative_vlms_as_object_centric_world_model_dissection.md)
+- [GraphGit：用场景图提交日志做可核验世界模型的操作系统 (GraphGit: A Robotic Manipulation System with Scene-Graph Memory and Checkable World Modeling)](./graphgit_a_robotic_manipulation_system_with_scene_graph_memo_dissection.md)
 - [Grounded-Dreamer：以物理錨定的世界模型合成資料訓練機器人操作策略 (Grounded-Dreamer: Robot Learning from World Model Synthetic Data with Physical Grounding)](./grounded_dreamer_robot_learning_from_world_model_synthetic_d_dissection.md)
 - [紧凑世界模型中的空间关系 Grounding：指令泄漏与无目标动力学修复 (Grounding Spatial Relations in a Compact World Model: Instruction Leakage and a Goal-Free Dynamics Fix)](./grounding_spatial_relations_in_a_compact_world_model_instruc_dissection.md)
 - [H-WM：分层世界模型引导的机器人任务与运动规划 (H-WM: Robotic Task and Motion Planning Guided by Hierarchical World Model)](./h_wm_robotic_task_and_motion_planning_guided_by_hierarchical_dissection.md)
