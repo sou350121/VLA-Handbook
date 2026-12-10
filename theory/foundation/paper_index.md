@@ -667,6 +667,7 @@
 | GRACE-VLA: Geometry-Guided Rapid and Adaptive Contact-Aware Execution for Flow-Matching Vision-Language-Action Models | [link](https://arxiv.org/abs/2612.06802) | [VLA后训] 🔧 daily 2026-12-07 |
 | ${\Psi}_{0.1}$: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation | [link](https://arxiv.org/abs/2612.06431) | [世界模型] 🔧 daily 2026-12-07 |
 | Never Stop Learning: Test-Time Reinforcement Learning for Vision-Language-Action Models | [link](https://arxiv.org/abs/2612.12304) | [RL] 🔧 daily 2026-12-09 |
+| GPS-VLA: Grounded Perceptual and Symbolic Memory for Vision-Language-Action Models | [link](https://arxiv.org/abs/2612.14078) | 🔧 daily 2026-12-10 |
 
 ### 動作生成
 
@@ -770,6 +771,10 @@
 | Continual Imitation Learning in World Action Models: Understanding Forgetting Across Modules | [link](https://tldr.takara.ai/p/2612.04886) | 📖 daily 2026-12-05 |
 | CoRGI: Collision-Aware VLA Replanning via Adaptive Guidance and Tail-to-Latent Initialization | [link](https://arxiv.org/abs/2612.06850) | 🔧 daily 2026-12-07 |
 | WrenchVLA: Learning Direct Wrench Control from Motion Demonstrations | [link](https://arxiv.org/abs/2612.12116) | 🔧 daily 2026-12-09 |
+| Loss Goes Down, the Robot Picks the Wrong Bowl: Embodied Priors Make Coding Agents Lifelong Robot Learners | [link](https://arxiv.org/abs/2612.14682) | [VLA后训] 🔧 daily 2026-12-10 |
+| ViewLA: Recovering Frozen VLA Performance through Active Camera Control | [link](https://arxiv.org/abs/2612.14488) | 🔧 daily 2026-12-10 |
+| Physical-Action Distillation: Learning VLA Policies from Heterogeneous Black-Box Teachers | [link](https://arxiv.org/abs/2612.14407) | [VLA后训] 🔧 daily 2026-12-10 |
+| Bind-and-Reconstruct Post-Training for VLA In-Context Learning | [link](https://arxiv.org/abs/2612.14355) | [VLA后训] 🔧 daily 2026-12-10 |
 
 ### 數據
 
