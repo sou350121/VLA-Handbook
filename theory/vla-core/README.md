@@ -114,7 +114,7 @@
 
 > 上方保留人工导读与主题分组。本节列出本目录内全部 Git 已追踪 Markdown 文件，包含综述与索引，不含 README。按文件路径排序。
 
-**共 211 份文档。**
+**共 212 份文档。**
 
 - [2D 还是 3D：谁主导 VLA 模型中的显著性？—— 三阶段 Token 剪枝框架与模态显著性感知 (2D or 3D: Who Governs Salience in VLA Models? -- Tri-Stage Token Pruning Framework with Modality Salience Awareness)](./2d_or_3d_who_governs_salience_in_vla_models_tri_stage_token_dissection.md)
 - [3DThinkVLA：通过3D思维引导协同训练赋予VLA模型隐式3D空间推理能力 (3DThinkVLA: Endowing Vision-Language-Action Models with Latent 3D Priors via 3D-Thinking-Guided Co-training)](./3dthinkvla_endowing_vision_language_action_models_with_laten_dissection.md)
@@ -314,6 +314,7 @@
 - [VGAS：价值引导的动作块选择用于少样本 VLA 适配 (Value-Guided Action-Chunk Selection for Few-Shot Vision-Language-Action Adaptation)](./vgas_value_guided_action_chunk_selection_for_few_shot_vision_dissection.md)
 - [VITRA：用真实人类手部视频做可扩展 VLA 预训练 (Scalable Vision-Language-Action Model Pretraining with Real-Life Human Activity Videos)](./vitra_scalable_vla_pretraining_human_activity_videos_2026.md)
 - [VLA 核心架构 (VLA Core Architectures)](./vla_arch.md)
+- [vla-hip：在 AMD APU 上用 HIP kernel 与参考门控数值做实时 VLA 推理 (vla-hip: Real-Time Vision-Language-Action Inference on an AMD APU with HIP Kernels and Reference-Gated Numerics)](./vla_hip_real_time_vision_language_action_inference_on_an_amd_dissection.md)
 - [VLA 研究主线梳理](./vla_research_mainline.md)
 - [VLA-Trace：通过表征与行为追踪诊断 VLA 模型 (VLA-Trace: Diagnosing Vision-Language-Action Models through Representation and Behavior Tracing)](./vla_trace_diagnosing_vision_language_action_models_through_r_dissection.md)
 - [云边交错：VLA-ULAP 用 7.4M 轻量预测器砍掉近半云端 VLA 调用 (VLA-ULAP: Interleaving Cloud VLA Calls with Ultra-Lightweight Local Action Prediction at the Edge)](./vla_ulap_interleaving_cloud_vla_calls_with_ultra_lightweight_dissection.md)
