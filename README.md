@@ -17,6 +17,21 @@
 3. **夹爪为什么总慢半拍？** 按[真机排查流程](cheat-sheet/failure-modes.md#real-world-diagnosis)分别测量观测、推理、排队和执行的耗时，再对照[多模态同步](deployment/multimodal_data_synchronization.md)检查时钟。
 4. **第一次抓空，重试成功怎么算？** 参照[失败恢复评测](system-design/evaluation.md#failure-recovery-evaluation)，用同一批任务分别报告首次成功率和允许重试后的完成率。
 
+<a id="vla-2026"></a>
+
+## 2026 年度发展图
+
+教机器人拿一次杯子，要示范怎么抓。让它连续拿三次，还得让它记住哪次抓空了、哪次真拿到了。**中途让它停两次，它还数得清吗？** 沿橙色编号走到第 7 关，看看研究者怎么测。
+
+<a href="cheat-sheet/timeline.md#cup-evidence">
+  <picture>
+    <source media="(max-width: 680px)" srcset="assets/vla_2026_cup_mobile.svg">
+    <img src="assets/vla_2026_cup.svg" width="100%" alt="一只杯子，八道关。2026 年 VLA 与世界模型研究时间线，从双臂真机示范、视频预测、指令引导，到失败评测、人类视频、触觉、记忆和执行反馈。">
+  </picture>
+</a>
+
+[八关原文与实验条件](cheat-sheet/timeline.md#cup-evidence) · [手机长图](assets/vla_2026_cup_mobile.svg) · [回看 2021 年以来的关键论文](cheat-sheet/timeline.md#paper-history)
+
 ## 近期内容选读
 
 - **[MiDiVLA](theory/foundation/midivla_pretraining_vision_language_action_models_with_multi_dissection.md)** 从没有动作标注的视频中提取预训练用的动作伪标签。读到真机实验时，留意微调还用到了哪些遥操作数据。
