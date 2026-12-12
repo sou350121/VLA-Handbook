@@ -669,6 +669,7 @@
 | Never Stop Learning: Test-Time Reinforcement Learning for Vision-Language-Action Models | [link](https://arxiv.org/abs/2612.12304) | [RL] 🔧 daily 2026-12-09 |
 | GPS-VLA: Grounded Perceptual and Symbolic Memory for Vision-Language-Action Models | [link](https://arxiv.org/abs/2612.14078) | 🔧 daily 2026-12-10 |
 | Real-Time VLAs with World Model Foresight | [link](https://arxiv.org/abs/2612.17132) | [世界模型] 🔧 daily 2026-12-11 |
+| MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos | [link](https://arxiv.org/abs/2612.16918) | [VLA后训] 🔧 daily 2026-12-11 |
 
 ### 動作生成
 
