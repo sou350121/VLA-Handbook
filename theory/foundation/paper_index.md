@@ -668,6 +668,7 @@
 | ${\Psi}_{0.1}$: A Steerable Humanoid VLA Model for Long-Horizon Loco-Manipulation | [link](https://arxiv.org/abs/2612.06431) | [世界模型] 🔧 daily 2026-12-07 |
 | Never Stop Learning: Test-Time Reinforcement Learning for Vision-Language-Action Models | [link](https://arxiv.org/abs/2612.12304) | [RL] 🔧 daily 2026-12-09 |
 | GPS-VLA: Grounded Perceptual and Symbolic Memory for Vision-Language-Action Models | [link](https://arxiv.org/abs/2612.14078) | 🔧 daily 2026-12-10 |
+| Real-Time VLAs with World Model Foresight | [link](https://arxiv.org/abs/2612.17132) | [世界模型] 🔧 daily 2026-12-11 |
 
 ### 動作生成
 
@@ -776,6 +777,8 @@
 | Physical-Action Distillation: Learning VLA Policies from Heterogeneous Black-Box Teachers | [link](https://arxiv.org/abs/2612.14407) | [VLA后训] 🔧 daily 2026-12-10 |
 | Bind-and-Reconstruct Post-Training for VLA In-Context Learning | [link](https://arxiv.org/abs/2612.14355) | [VLA后训] 🔧 daily 2026-12-10 |
 | Beyond Linear Decodability: Understanding and Improving Instruction Following in World Action Models | [link](https://arxiv.org/abs/2611.27401) | [世界模型] 🔧 daily 2026-12-12 |
+| Learn, Then Edit: LLM-Agent Weight-Space Programming for Continual VLA Learning | [link](https://arxiv.org/abs/2612.16706) | [VLA后训] 🔧 daily 2026-12-11 |
+| How Far Next: Interaction-Guided Adaptive Action Chunking for Vision-Language-Action Policies | [link](https://arxiv.org/abs/2612.16123) | 🔧 daily 2026-12-11 |
 
 ### 數據
 
@@ -811,6 +814,7 @@
 | RoboHarness-RL: Agentic Reinforcement Learning for VLM-Based Robot Manipulation | [link](https://arxiv.org/abs/2611.32016) | [RL] 🔧 daily 2026-11-25 |
 | Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning | [link](https://arxiv.org/abs/2612.02557) | [RL] 🔧 daily 2026-12-03 |
 | EmbodiX: Robot morphology bridges task intent and robot-native action for embodied intelligence | [link](https://arxiv.org/abs/2612.07456) | 🔧 daily 2026-12-08 |
+| Live Imitation: Robot Learning in Minutes | [link](https://arxiv.org/abs/2612.16126) | [RL] 🔧 daily 2026-12-11 |
 
 ### 部署
 
@@ -888,6 +892,7 @@
 | Bridging the Near-Field Blind Spot: Phase-Selective Geometric Guidance for Dexterous VLAs | [link](https://arxiv.org/abs/2612.12606) | 🎯 tactile \| 🔧 daily 2026-12-09 |
 | Game Agents Are Zero-Shot Robot Agents: Gamified Embodiment Alignment for Contact-Rich Manipulation | [link](https://tldr.takara.ai/p/2612.10228) | 🎯 tactile \| 🔧 daily 2026-12-09 |
 | GeoRefiner: Geometry-Conditioned Plug-and-Play Action Refinement for Vision-Language-Action Models | [link](https://arxiv.org/abs/2612.16438) | 🎯 tactile \| 🔧 daily 2026-12-12 |
+| Dataset as Policy: Generalizing Dexterity through Agentic Composition | [link](https://tldr.takara.ai/p/2612.14378) | 🎯 tactile \| 🔧 daily 2026-12-11 |
 
 ### 其他
 
