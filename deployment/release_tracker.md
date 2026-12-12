@@ -304,3 +304,4 @@
 | 2026-12-08 | Boston Dynamics | product | Boston Dynamics发布Visual Vibration Inspection视觉振动检测功能，帮助维护团队识别需要进一步检查的细微机械运动。 | 🔧 | news | https://bostondynamics.com/blog/introducing-visual-vibration-inspection/ |
 | 2026-12-10 | LeRobot | toolchain | v0.7.1 released |  | github_release | https://github.com/huggingface/lerobot/releases/tag/v0.7.1 |
 | 2026-12-11 | Genesis | sim | v1.5.1 released |  | github_release | https://github.com/Genesis-Embodied-AI/genesis-world/releases/tag/v1.5.1 |
+| 2026-12-07 | NVIDIA Robotics | product | NVIDIA在NeurIPS 2026上展示面向更快智能体、更聪明机器人的开放模型与工具，包括机器人视觉语言动作模型Alpamayo 2 Edge、人形操作世界动作模型GR00T 2以及Cosmos物理AI平台相关研究。 | ⚡ | news | https://blogs.nvidia.com/blog/neurips-open-models-research/?nvid=nv-csfg-680379 |
