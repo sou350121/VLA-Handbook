@@ -775,6 +775,7 @@
 | ViewLA: Recovering Frozen VLA Performance through Active Camera Control | [link](https://arxiv.org/abs/2612.14488) | 🔧 daily 2026-12-10 |
 | Physical-Action Distillation: Learning VLA Policies from Heterogeneous Black-Box Teachers | [link](https://arxiv.org/abs/2612.14407) | [VLA后训] 🔧 daily 2026-12-10 |
 | Bind-and-Reconstruct Post-Training for VLA In-Context Learning | [link](https://arxiv.org/abs/2612.14355) | [VLA后训] 🔧 daily 2026-12-10 |
+| Beyond Linear Decodability: Understanding and Improving Instruction Following in World Action Models | [link](https://arxiv.org/abs/2611.27401) | [世界模型] 🔧 daily 2026-12-12 |
 
 ### 數據
 
@@ -886,6 +887,7 @@
 | ViTacDex: Visuo-Tactile Policy Learning for Dexterous In-hand Object Reorientation | [link](https://arxiv.org/abs/2612.12760) | 🎯 tactile \| 🔧 daily 2026-12-09 |
 | Bridging the Near-Field Blind Spot: Phase-Selective Geometric Guidance for Dexterous VLAs | [link](https://arxiv.org/abs/2612.12606) | 🎯 tactile \| 🔧 daily 2026-12-09 |
 | Game Agents Are Zero-Shot Robot Agents: Gamified Embodiment Alignment for Contact-Rich Manipulation | [link](https://tldr.takara.ai/p/2612.10228) | 🎯 tactile \| 🔧 daily 2026-12-09 |
+| GeoRefiner: Geometry-Conditioned Plug-and-Play Action Refinement for Vision-Language-Action Models | [link](https://arxiv.org/abs/2612.16438) | 🎯 tactile \| 🔧 daily 2026-12-12 |
 
 ### 其他
 
