@@ -96,7 +96,7 @@
 
 > 上方保留人工导读与主题分组。本节列出本目录内全部 Git 已追踪 Markdown 文件，包含综述与索引，不含 README。按文件路径排序。
 
-**共 97 份文档。**
+**共 98 份文档。**
 
 - [ABot-World-0.5：用规模化交互数据换“可依赖的物理后果” (ABot-World-0.5: Reliable Physical Intelligence via Scaling)](./abot_world_05_reliable_physical_intelligence_via_scaling_dissection.md)
 - [动作-效应记忆预训练用于机器人操作 (Action-Effect Memory Pretraining for Robot Manipulation)](./action_effect_memory_pretraining_for_robot_manipulation_dissection.md)
@@ -146,6 +146,7 @@
 - [终身模仿学习与多模态潜在回放 (Lifelong Imitation Learning with Multimodal Latent Replay and Incremental Adjustment)](./lifelong_imitation_learning_with_multimodal_latent_replay_an_dissection.md)
 - [VLA 文献核心技术归纳 (Literature Technical Review)](./literature_review.md)
 - [VLA 数学必备：从直觉到实作](./math_for_vla.md)
+- [MiDiVLA：用多尺度解耦潜在动作从互联网视频预训练 VLA 模型 (MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos)](./midivla_pretraining_vision_language_action_models_with_multi_dissection.md)
 - [Mix-QVLA：任务证据感知的 VLA 混合精度量化 (Mix-QVLA: Task-Evidence-Aware Mixed-Precision Quantization of Vision-Language-Action Models)](./mix_qvla_task_evidence_aware_mixed_precision_quantization_of_dissection.md)
 - [弹性模组化架构 Table 生成器（VLA Modular Pipelines）](./modular_pipeline_table_generator.md)
 - [多教师在线策略蒸馏：把域专用 Flow-Based VLA 合并进共享学生 (Multi-Teacher On-Policy Distillation for Flow-Based Vision-Language-Action Models)](./multi_teacher_on_policy_distillation_for_flow_based_vision_l_dissection.md)
