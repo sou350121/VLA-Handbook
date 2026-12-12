@@ -303,3 +303,4 @@
 | 2026-12-01 | Xpeng Robotics | product | 11月交付公告回顾：IRON在第八届小鹏科技日登台演讲并与超2000名观众现场自由交流互动、全程无遥控操作，随后在广州车展正式“上岗”承担迎宾接待、展区导览与车辆讲解。 | 🔧 | news | https://www.xiaopeng.com/news/company_news/5629.html |
 | 2026-12-08 | Boston Dynamics | product | Boston Dynamics发布Visual Vibration Inspection视觉振动检测功能，帮助维护团队识别需要进一步检查的细微机械运动。 | 🔧 | news | https://bostondynamics.com/blog/introducing-visual-vibration-inspection/ |
 | 2026-12-10 | LeRobot | toolchain | v0.7.1 released |  | github_release | https://github.com/huggingface/lerobot/releases/tag/v0.7.1 |
+| 2026-12-11 | Genesis | sim | v1.5.1 released |  | github_release | https://github.com/Genesis-Embodied-AI/genesis-world/releases/tag/v1.5.1 |
