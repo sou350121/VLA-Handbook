@@ -90,12 +90,13 @@
 
 > 上方保留人工导读与主题分组。本节列出本目录内全部 Git 已追踪 Markdown 文件，包含综述与索引，不含 README。按文件路径排序。
 
-**共 115 份文档。**
+**共 116 份文档。**
 
 - [AcceRL：面向 VLA 的分布式异步强化学习与世界模型框架 (AcceRL: A Distributed Asynchronous Reinforcement Learning and World Model Framework for Vision-Language-Action Models)](./accerl_a_distributed_asynchronous_reinforcement_learning_and_dissection.md)
 - [AeroAct: 动作中心世界-动作模型用于语言条件四旋翼飞行 (AeroAct: Action-Centered World-Action Models for Language-Conditioned Quadrotor Flight)](./aeroact_action_centered_world_action_models_for_language_con_dissection.md)
 - [Agent World Model：无限合成环境赋能智能体强化学习 (Agent World Model: Infinity Synthetic Environments for Agentic Reinforcement Learning)](./agent_world_model_infinity_synthetic_environments_for_agenti_dissection.md)
 - [AtomVLA：世界模型驱动的离线后训练，把长程任务拆成“原子步骤” (AtomVLA: Scalable Post-Training for Robotic Manipulation via Predictive Latent World Models)](./atomvla_offline_post_training_predictive_latent_world_models_2026.md)
+- [超越线性可解码性：理解并改进世界动作模型的指令跟随 (Beyond Linear Decodability: Understanding and Improving Instruction Following in World Action Models)](./beyond_linear_decodability_understanding_and_improving_instr_dissection.md)
 - [因果动作增益世界动作模型 (CAG-WAM: Causal Action-Gain World Action Models for Robot Manipulation)](./cag_wam_causal_action_gain_world_action_models_for_robot_man_dissection.md)
 - [因果世界建模用于机器人控制 (Causal World Modeling for Robot Control)](./causal_world_modeling_for_robot_control_dissection.md)
 - [接触前执行监控：基于动作条件潜在世界模型的 VLA 安全卫士 (ContactGuard: Pre-Contact Execution Monitoring with Action-Conditioned Latent World Models)](./contactguard_pre_contact_execution_monitoring_with_action_co_dissection.md)
