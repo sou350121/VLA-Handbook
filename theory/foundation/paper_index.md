@@ -780,6 +780,9 @@
 | Beyond Linear Decodability: Understanding and Improving Instruction Following in World Action Models | [link](https://arxiv.org/abs/2611.27401) | [世界模型] 🔧 daily 2026-12-12 |
 | Learn, Then Edit: LLM-Agent Weight-Space Programming for Continual VLA Learning | [link](https://arxiv.org/abs/2612.16706) | [VLA后训] 🔧 daily 2026-12-11 |
 | How Far Next: Interaction-Guided Adaptive Action Chunking for Vision-Language-Action Policies | [link](https://arxiv.org/abs/2612.16123) | 🔧 daily 2026-12-11 |
+| WorldMemory: Unifying Recall and Prediction in World Action Models | [link](https://arxiv.org/abs/2612.18403) | [世界模型] 🔧 daily 2026-12-14 |
+| Rethinking Exploration in Online RL with Diffusion-Based Robot Policies | [link](https://arxiv.org/abs/2612.17766) | [RL] 🔧 daily 2026-12-14 |
+| LAXE: Learning a Unified Latent Action Space across Embodiments | [link](https://arxiv.org/abs/2612.17745) | [世界模型] 🔧 daily 2026-12-14 |
 
 ### 數據
 
@@ -921,3 +924,4 @@
 | DRIFT: A Residual Flow Adapter for Decoding Continuous Outputs in Vision-Language Models | [link](https://arxiv.org/abs/2606.05758) | [VLA后训] 🔧 daily 2026-10-29 |
 | EgoGeneralist: Unifying Egocentric Action-Video Tasks through Video-Native Modeling | [link](https://tldr.takara.ai/p/2611.08477) | [世界模型] 📖 daily 2026-11-07 |
 | InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning | [link](https://arxiv.org/abs/2612.04415) | [RL] 🔧 daily 2026-12-04 |
+| Support-Constrained RL Enables Real-World Policy Improvement without Real-World Experience | [link](https://arxiv.org/abs/2606.27475) | [RL] 🔧 daily 2026-12-14 |
