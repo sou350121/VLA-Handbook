@@ -53,7 +53,7 @@
 
 > 上方保留人工导读与主题分组。本节列出本目录内全部 Git 已追踪 Markdown 文件，包含综述与索引，不含 README。按文件路径排序。
 
-**共 127 份文档。**
+**共 128 份文档。**
 
 - [3DROID：可渲染 3D Gaussian 機器人數據集與逐場景可靠性度量 (3DROID: A Renderable 3D Gaussian Dataset with Measured Per-Scene Reliability)](./3droid_a_renderable_3d_gaussian_dataset_with_measured_per_sc_dissection.md)
 - [生物物理線蟲神經環路作為視覺魯棒機器人操作的「任務無關動力學核心」 (A Biophysically Detailed C. elegans Circuit as a Task-Agnostic Dynamical Core for Visually Robust Robot Manipulation)](./a_biophysically_detailed_c_elegans_circuit_as_a_task_agnosti_dissection.md)
@@ -143,6 +143,7 @@
 - [Physics of AI：把神经网络当物理系统来研究](./physics_of_ai_liuziming.md)
 - [PhysicsLENS：診斷視頻生成模型的「物理屬性盲區」 (PhysicsLENS: Diagnosing Physical Property Blindness in Video Generation Models)](./physicslens_diagnosing_physical_property_blindness_in_video_dissection.md)
 - [鸽子“自带导航”的硬核机制：内耳前庭系统的电流检测式磁感（2025 Science + Nature 新闻解读）](./pigeon_magnetoreception_vestibular_electrosense.md)
+- [PyRUA-Coder 1.0：用代码承载动作、用残差上下文替代思维链 (PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent)](./pyrua_coder_10_towards_a_real_time_open_world_robot_use_agen_dissection.md)
 - [R2S-Eval：基于 VLM 偏好评估的真实到仿真校准机器人评测框架 (R2S-Eval: Robot Evaluation with Real-to-Sim Calibration via Vision-Language Models)](./r2s_eval_robot_evaluation_with_real_to_sim_calibration_via_v_dissection.md)
 - [Recova：代理引導的自主機器人操作失敗恢復 (Recova: Agent-Guided Failure Recovery for Autonomous Robotic Manipulation)](./recova_agent_guided_failure_recovery_for_autonomous_robotic_dissection.md)
 - [以预言强化动作策略 (Reinforcing Action Policies by Prophesying)](./reinforcing_action_policies_by_prophesying_dissection.md)
