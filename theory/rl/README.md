@@ -71,7 +71,7 @@
 
 > 上方保留人工导读与主题分组。本节列出本目录内全部 Git 已追踪 Markdown 文件，包含综述与索引，不含 README。按文件路径排序。
 
-**共 47 份文档。**
+**共 48 份文档。**
 
 - [AlphaNIST：从二值任务奖励中涌现的装配技能 (AlphaNIST: Emergent Assembly Skills from Binary Task Rewards)](./alphanist_emergent_assembly_skills_from_binary_task_rewards_dissection.md)
 - [超越示教：面向 VLA 的强化学习仿真—真实协同训练 (Beyond Imitation: Reinforcement Learning-Based Sim-Real Co-Training for VLA Models)](./beyond_imitation_reinforcement_learning_based_sim_real_co_tr_dissection.md)
@@ -111,6 +111,7 @@
 - [並行仿真中的視覺語言獎勵學習規模化 (Scaling Vision-Language Reward Learning for Robot Manipulation in Parallel Simulation)](./scaling_vision_language_reward_learning_for_robot_manipulati_dissection.md)
 - [SEAR：样本高效动作分块强化学习 (Sample Efficient Action Chunking Reinforcement Learning)](./sear_sample_efficient_action_chunking_reinforcement_learning_dissection.md)
 - [SOLE-R1：视频语言推理作为机器人在线强化学习的唯一奖励信号 (SOLE-R1: Video-Language Reasoning as the Sole Reward for On-Robot Reinforcement Learning)](./sole_r1_video_language_reasoning_as_the_sole_reward_for_on_r_dissection.md)
+- [支持集约束的仿真 RL：不碰真实试错也能改进真实机器人策略 (Support-Constrained RL Enables Real-World Policy Improvement without Real-World Experience)](./support_constrained_rl_enables_real_world_policy_improvement_dissection.md)
 - [TEMPO：语义-动作解耦的 RL 后训练框架 (TEMPO: Semantic-Action Decoupled RL Post-Training for Vision-Language-Action Models)](./tempo_semantic_action_decoupled_rl_post_training_for_vision_dissection.md)
 - [用 VLM 词元概率做零样本机器人奖励 (TOPReward: Token Probabilities as Hidden Zero-Shot Rewards for Robotics)](./topreward_token_probabilities_as_hidden_zero_shot_rewards_fo_dissection.md)
 - [U2O RL：用无监督离线技能预训练替代“任务奖励离线预训练” (Unsupervised-to-Online Reinforcement Learning, 2024)](./unsupervised_to_online_reinforcement_learning_u2o_2024.md)
