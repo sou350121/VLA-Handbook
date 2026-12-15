@@ -397,3 +397,4 @@ FastUMI Pro 是从学术界 FastUMI 升级而来的工业级、无本体数据�
 | 2026-12-07 | ⚡ | Agibot | 据Counterpoint Research数据，智元在2026年第三季度以28.8%的份额保持全球人形机器人出货量第一，当季全球出货超1.6万台。 | 来源称服务与导览应用是出货增长主因，人形机器人正加快部署于主题公园、景区和零售门店等面向消费者的场景，显示智元在商用服务场景的出货领先地位。 | [来源](https://www.agibot.com/news/newsroom/agibot-retains-global-lead-in-humanoid-robot-shi-8ud31f) |
 | 2026-12-08 | ⚡ | Xpeng Robotics | 小鹏在司庆报道中重申规划：预计2027年1月IRON进入硬件量产阶段，第一季度以导购身份进入部分门店实习，第二季度正式对外发布，2027年下半年全球上市。 | 该时间表为规划性表述，若按期推进，IRON将从展示演示转向门店商业化岗位；目前仍处于量产准备阶段。 | [来源](https://www.xiaopeng.com/news/company_news/5632.html) |
 | 2026-12-01 | 🔧 | Xpeng Robotics | 11月交付公告回顾：IRON在第八届小鹏科技日登台演讲并与超2000名观众现场自由交流互动、全程无遥控操作，随后在广州车展正式“上岗”承担迎宾接待、展区导览与车辆讲解。 | 影响尚待验证。 | [来源](https://www.xiaopeng.com/news/company_news/5629.html) |
+| 2026-12-11 | 🔧 | LimX Dynamics | 逐际动力发布 TRON 2 Perception Kit 与 Autonomous Mobile Manipulation Kit 的快速入门指南，涵盖建图、重定位、自主导航及机械臂自主移动操作流程。 | 影响尚待验证。 | [来源](https://www.limxdynamics.com/ko/documents/919193849354653696#1) |
