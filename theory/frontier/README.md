@@ -53,7 +53,7 @@
 
 > 上方保留人工导读与主题分组。本节列出本目录内全部 Git 已追踪 Markdown 文件，包含综述与索引，不含 README。按文件路径排序。
 
-**共 129 份文档。**
+**共 130 份文档。**
 
 - [3DROID：可渲染 3D Gaussian 機器人數據集與逐場景可靠性度量 (3DROID: A Renderable 3D Gaussian Dataset with Measured Per-Scene Reliability)](./3droid_a_renderable_3d_gaussian_dataset_with_measured_per_sc_dissection.md)
 - [生物物理線蟲神經環路作為視覺魯棒機器人操作的「任務無關動力學核心」 (A Biophysically Detailed C. elegans Circuit as a Task-Agnostic Dynamical Core for Visually Robust Robot Manipulation)](./a_biophysically_detailed_c_elegans_circuit_as_a_task_agnosti_dissection.md)
@@ -174,6 +174,7 @@
 - [从野生第一视角视频学导航 VLA：VEGA 的几何轨迹监督 (VEGA: Learning Navigation VLAs from In-the-Wild Egocentric Video with Geometric Trajectory Supervision)](./vega_learning_navigation_vlas_from_in_the_wild_egocentric_vi_dissection.md)
 - [从视频到形式化规范：Video2STL 如何把「看会的动作」变成可训练的信号 (Video2STL: Grounding VLM-Generated Temporal Specifications for Robot Learning)](./video2stl_grounding_vlm_generated_temporal_specifications_fo_dissection.md)
 - [Vision-Language-Delta-Action：把紧凑 Delta 作为可操作的状态转移接口 (Vision-Language-Delta-Action: Learning Compact Deltas as Actionable Transition Interfaces for Robotic Manipulation)](./vision_language_delta_action_learning_compact_deltas_as_acti_dissection.md)
+- [视觉思维动作模型：把视频基础模型落地为可泛化机器人操作 (Visual Thought Action Model: Grounding Video Foundation Models for Generalizable Robot Manipulation)](./visual_thought_action_model_grounding_video_foundation_model_dissection.md)
 - [显式动作空间接地：让预训练 VLM 原生成为机械臂动作模型 (VLMs are Native Action Models: Unleashing the Manipulation Capabilities of VLMs with Explicit Action-Space Grounding)](./vlms_are_native_action_models_unleashing_the_manipulation_ca_dissection.md)
 - [什么在何时重要？诊断与改进视觉运动模仿策略中的条件视觉定位 (What Matters, When? Diagnosing and Improving Conditional Visual Grounding in Visuomotor Imitation Policies)](./what_matters_when_diagnosing_and_improving_conditional_visua_dissection.md)
 - [具身策略该记住什么？面向非马尔可夫机器人控制的策略充分记忆](./what_should_an_embodied_policy_model_remember_learning_polic_dissection.md)
