@@ -96,7 +96,7 @@
 
 > 上方保留人工导读与主题分组。本节列出本目录内全部 Git 已追踪 Markdown 文件，包含综述与索引，不含 README。按文件路径排序。
 
-**共 86 份文档。**
+**共 87 份文档。**
 
 - [分层时空动作分词器：上下文模仿学习的新范式 (HiST-AT: A Hierarchical Spatiotemporal Action Tokenizer for In-Context Imitation Learning)](./a_hierarchical_spatiotemporal_action_tokenizer_for_in_contex_dissection.md)
 - [弹性视觉智能体的架构模式语言 (A Pattern Language for Resilient Visual Agents)](./a_pattern_language_for_resilient_visual_agents_dissection.md)
@@ -183,6 +183,7 @@
 - [VLM Promptable Representations：用“可提示表征”给 RL 注入常识 (PR2L, 2024/2025)](./vlm_promptable_representations_for_rl_pr2l_2025.md)
 - [VLSA: 即插即用安全约束层的 VLA 模型 (VLSA: Vision-Language-Action Models with Plug-and-Play Safety Constraint Layer)](./vlsa_vision_language_action_models_with_plug_and_play_safety_dissection.md)
 - [用「數位孿生」錨定真實影片預測：Real-Sim-Real 世界模型 (VPTwin: Real-Sim-Real Video Prediction for Robotic Manipulation Planning)](./vptwin_real_sim_real_video_prediction_for_robotic_manipulati_dissection.md)
+- [WeaveVLA：长程机器人策略的权重该固定吗？(WeaveVLA: Should Long-Horizon Robot Policies Keep Their Weights Fixed?)](./weavevla_should_long_horizon_robot_policies_keep_their_weigh_dissection.md)
 - [何时执行、询问或学习：不确定性感知策略转向 (When to Act, Ask, or Learn: Uncertainty-Aware Policy Steering)](./when_to_act_ask_or_learn_uncertainty_aware_policy_steering_dissection.md)
 
 <!-- VLA:THEORY-NAV:END -->
