@@ -670,6 +670,7 @@
 | GPS-VLA: Grounded Perceptual and Symbolic Memory for Vision-Language-Action Models | [link](https://arxiv.org/abs/2612.14078) | 🔧 daily 2026-12-10 |
 | Real-Time VLAs with World Model Foresight | [link](https://arxiv.org/abs/2612.17132) | [世界模型] 🔧 daily 2026-12-11 |
 | MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos | [link](https://arxiv.org/abs/2612.16918) | [VLA后训] 🔧 daily 2026-12-11 |
+| Knowing Where to Go: Generalizing Mobile Manipulation to Unseen Environments from a Single Video | [link](https://arxiv.org/abs/2612.24470) | 🔧 daily 2026-12-16 |
 
 ### 動作生成
 
@@ -783,6 +784,7 @@
 | WorldMemory: Unifying Recall and Prediction in World Action Models | [link](https://arxiv.org/abs/2612.18403) | [世界模型] 🔧 daily 2026-12-14 |
 | Rethinking Exploration in Online RL with Diffusion-Based Robot Policies | [link](https://arxiv.org/abs/2612.17766) | [RL] 🔧 daily 2026-12-14 |
 | LAXE: Learning a Unified Latent Action Space across Embodiments | [link](https://arxiv.org/abs/2612.17745) | [世界模型] 🔧 daily 2026-12-14 |
+| A Few Minutes of Robot Motion Make Location Words Usable for a VLA | [link](https://arxiv.org/abs/2612.23524) | [VLA后训] 🔧 daily 2026-12-16 |
 
 ### 數據
 
@@ -819,6 +821,7 @@
 | Neso: Unlocking Robot-Use Capability in LLMs Efficiently via Reinforcement Learning | [link](https://arxiv.org/abs/2612.02557) | [RL] 🔧 daily 2026-12-03 |
 | EmbodiX: Robot morphology bridges task intent and robot-native action for embodied intelligence | [link](https://arxiv.org/abs/2612.07456) | 🔧 daily 2026-12-08 |
 | Live Imitation: Robot Learning in Minutes | [link](https://arxiv.org/abs/2612.16126) | [RL] 🔧 daily 2026-12-11 |
+| HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling | [link](https://arxiv.org/abs/2612.24933) | [世界模型] 🔧 daily 2026-12-16 |
 
 ### 部署
 
@@ -897,6 +900,8 @@
 | Game Agents Are Zero-Shot Robot Agents: Gamified Embodiment Alignment for Contact-Rich Manipulation | [link](https://tldr.takara.ai/p/2612.10228) | 🎯 tactile \| 🔧 daily 2026-12-09 |
 | GeoRefiner: Geometry-Conditioned Plug-and-Play Action Refinement for Vision-Language-Action Models | [link](https://arxiv.org/abs/2612.16438) | 🎯 tactile \| 🔧 daily 2026-12-12 |
 | Dataset as Policy: Generalizing Dexterity through Agentic Composition | [link](https://tldr.takara.ai/p/2612.14378) | 🎯 tactile \| 🔧 daily 2026-12-11 |
+| Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors | [link](https://arxiv.org/abs/2612.24864) | 🎯 tactile \| 🔧 daily 2026-12-16 |
+| UViP: Learning Action-Aligned Sensor Utility for Adaptive Visuotactile Manipulation | [link](https://arxiv.org/abs/2612.23979) | 🎯 tactile \| 🔧 daily 2026-12-16 |
 
 ### 其他
 
