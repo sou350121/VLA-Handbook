@@ -90,7 +90,7 @@
 
 > 上方保留人工导读与主题分组。本节列出本目录内全部 Git 已追踪 Markdown 文件，包含综述与索引，不含 README。按文件路径排序。
 
-**共 118 份文档。**
+**共 119 份文档。**
 
 - [AcceRL：面向 VLA 的分布式异步强化学习与世界模型框架 (AcceRL: A Distributed Asynchronous Reinforcement Learning and World Model Framework for Vision-Language-Action Models)](./accerl_a_distributed_asynchronous_reinforcement_learning_and_dissection.md)
 - [AeroAct: 动作中心世界-动作模型用于语言条件四旋翼飞行 (AeroAct: Action-Centered World-Action Models for Language-Conditioned Quadrotor Flight)](./aeroact_action_centered_world_action_models_for_language_con_dissection.md)
@@ -131,6 +131,7 @@
 - [Grounded-Dreamer：以物理錨定的世界模型合成資料訓練機器人操作策略 (Grounded-Dreamer: Robot Learning from World Model Synthetic Data with Physical Grounding)](./grounded_dreamer_robot_learning_from_world_model_synthetic_d_dissection.md)
 - [紧凑世界模型中的空间关系 Grounding：指令泄漏与无目标动力学修复 (Grounding Spatial Relations in a Compact World Model: Instruction Leakage and a Goal-Free Dynamics Fix)](./grounding_spatial_relations_in_a_compact_world_model_instruc_dissection.md)
 - [H-WM：分层世界模型引导的机器人任务与运动规划 (H-WM: Robotic Task and Motion Planning Guided by Hierarchical World Model)](./h_wm_robotic_task_and_motion_planning_guided_by_hierarchical_dissection.md)
+- [HWM-0：统一世界模型扩展机器人学习（HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling）](./hwm_0_technical_report_scaling_robot_learning_through_unifie_dissection.md)
 - [ImageWAM：世界动作模型真的需要视频生成吗？(ImageWAM: Do World Action Models Really Need Video Generation, or Just Image Editing?)](./imagewam_do_world_action_models_really_need_video_generation_dissection.md)
 - [用接地潜在动作世界模型从异构演示中学习 (Imitation from Heterogeneous Demonstrations using Grounded Latent-Action World Models)](./imitation_from_heterogeneous_demonstrations_using_grounded_l_dissection.md)
 - [保留未来，丢掉推演：RIFT 让世界动作模型一步生成未来缓存 (Keep the Future, Drop the Rollout: RIFT for World Action Models)](./keep_the_future_drop_the_rollout_rift_for_world_action_model_dissection.md)
