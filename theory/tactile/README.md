@@ -74,13 +74,14 @@
 
 > 上方保留人工导读与主题分组。本节列出本目录内全部 Git 已追踪 Markdown 文件，包含综述与索引，不含 README。按文件路径排序。
 
-**共 77 份文档。**
+**共 78 份文档。**
 
 - [用视觉行动、用触觉校验：Tacmi 给预训练 VLA 外挂触觉记忆](./act_with_sight_verify_by_touch_adapting_vlas_to_object_inser_dissection.md)
 - [主动触觉探索用于刚体姿态与形状估计 (Active Tactile Exploration for Rigid Body Pose and Shape Estimation)](./active_tactile_exploration_for_rigid_body_pose_and_shape_est_dissection.md)
 - [Active Tactile Exploration：仅触觉的刚体位姿+形状估计 (Active Tactile Exploration for Rigid Body Pose and Shape Estimation)](./active_tactile_exploration_rigid_body_pose_shape_eig_2026.md)
 - [敏捷触觉世界动作模型：把触觉世界模型压进 ~10ms 推理 (Agile-WAM: An Agile Tactile World Action Model for Contact-Rich Robot Control)](./agile_wam_an_agile_tactile_world_action_model_for_contact_ri_dissection.md)
 - [Bench2Dex：跨 12 种灵巧手的双臂视觉-触觉操作基准 (Bench2Dex: Benchmarking Visuo-Tactile Bimanual Dexterous Manipulation Across Dexterous Hands)](./bench2dex_benchmarking_visuo_tactile_bimanual_dexterous_mani_dissection.md)
+- [摄像头就够了：让 VLA 学会无力传感器的接触密集操作 (Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors)](./camera_is_all_you_need_teaching_vla_contact_rich_manipulatio_dissection.md)
 - [CompVLA：面向接触丰富操作的可变柔顺 VLA (CompVLA: A Variable Compliance Vision-Language-Action Model for Contact-rich Manipulation)](./compvla_a_variable_compliance_vision_language_action_model_f_dissection.md)
 - [DEFT-VLA：面向接触丰富操作的分阶段力觉专精 (DEFT-VLA: Stage-Localized Force Specialization for Contact-Rich Robotic Manipulation)](./deft_vla_stage_localized_force_specialization_for_contact_ri_dissection.md)
 - [DexRemo：力感知三指手与接触丰富“移除式”操作任务套件 (DexRemo: A Force-Sensing Hand Platform and Task Suite for Contact-Rich Removal Manipulation)](./dexremo_a_force_sensing_hand_platform_and_task_suite_for_con_dissection.md)
