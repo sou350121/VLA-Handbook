@@ -308,3 +308,6 @@
 | 2026-12-11 | LimX Dynamics | product | 逐际动力发布 TRON 2 Perception Kit 与 Autonomous Mobile Manipulation Kit 的快速入门指南，涵盖建图、重定位、自主导航及机械臂自主移动操作流程。 | 🔧 | news | https://www.limxdynamics.com/ko/documents/919193849354653696#1 |
 | 2026-12-15 | Genesis | sim | v1.6.0 released |  | github_release | https://github.com/Genesis-Embodied-AI/genesis-world/releases/tag/v1.6.0 |
 | 2026-12-16 | MuJoCo | sim | 4.2.0 released |  | github_release | https://github.com/google-deepmind/mujoco/releases/tag/4.2.0 |
+| 2026-12-16 | NVIDIA Robotics | product | NVIDIA 技术博客发布四个基于 Jetson 边缘平台的开源模型项目，涵盖视觉理解、对话机器人、机器人学习与视频分析，包括用 Isaac GR00T 策略编排仿真工厂机器人、为 Reachy Mini 增加语音与手势交互。 | 🔧 | news | https://developer.nvidia.com/blog/build-your-next-ai-project-using-open-models-on-nvidia-jetson/?ncid=so-link-389462-vt48 |
+| 2026-12-16 | Boston Dynamics | product | Boston Dynamics披露数周前将Atlas人形机器人带到现代汽车集团美国Metaplant工厂（HMGMA）进行为期一周的概念验证部署，并在CoRL上分享了早期成果，文章拆解了所运行的行为栈及预期瓶颈。 | 🔧 | news | https://bostondynamics.com/blog/actions-and-agents-for-long-horizon-work/?utm_campaign=CY26Q4-Atlas-POC&utm_source=linkedin&utm_medium=social |
+| 2026-12-15 | Agility Robotics | product | Agility宣布将于2027年1月6-9日在拉斯维加斯CES 2027（LVCC北馆10502展位）举行Digit 5全球首发，并现场演示其下一代人形机器人原型的新能力。 | 🔧 | news | https://www.agilityrobotics.com/content/agility-robotics-to-showcase-next-generation-humanoid-robot-digit-5-at-ces-2027 |
