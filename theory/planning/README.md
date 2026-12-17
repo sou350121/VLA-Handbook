@@ -96,7 +96,7 @@
 
 > 上方保留人工导读与主题分组。本节列出本目录内全部 Git 已追踪 Markdown 文件，包含综述与索引，不含 README。按文件路径排序。
 
-**共 87 份文档。**
+**共 88 份文档。**
 
 - [分层时空动作分词器：上下文模仿学习的新范式 (HiST-AT: A Hierarchical Spatiotemporal Action Tokenizer for In-Context Imitation Learning)](./a_hierarchical_spatiotemporal_action_tokenizer_for_in_contex_dissection.md)
 - [弹性视觉智能体的架构模式语言 (A Pattern Language for Resilient Visual Agents)](./a_pattern_language_for_resilient_visual_agents_dissection.md)
@@ -127,6 +127,7 @@
 - [具身思维链：让 VLA 先“想清楚再动手” (Robotic Control via Embodied Chain-of-Thought Reasoning, 2024)](./embodied_chain_of_thought_robotic_control_2024.md)
 - [ENACT：它不是再做一个 benchmark，而是在追问 VLM 有没有“具身认知”？ (ENACT: Evaluating Embodied Cognition with World Modeling of Egocentric Interaction)](./enact_embodied_cognition_world_modeling_egocentric_interaction_2025.md)
 - [FailSafe：VLA 模型的失败推理与恢复系统 (FailSafe: Reasoning and Recovery from Failures in Vision-Language-Action Models)](./failsafe_reasoning_and_recovery_from_failures_in_vision_lang_dissection.md)
+- [从状态到转移：重访 World-Action Models 中的表征对齐 (From States to Transitions: Revisiting Representation Alignment in World-Action Models)](./from_states_to_transitions_revisiting_representation_alignme_dissection.md)
 - [GeneralVLA-2：几何感知重建与受控记忆驱动机器人规划 (GeneralVLA-2: Geometry-Aware Reconstruction and Governed Memory for Robot Planning)](./generalvla_2_geometry_aware_reconstruction_and_governed_memo_dissection.md)
 - [AgiBot：ERIQ + FACT + GenieReasoner —— 量化“推理→动作”的传递损耗](./geniereasoner_eriq_fact.md)
 - [HazardArena：评估 VLA 模型的语义安全 (HazardArena: Evaluating Semantic Safety in Vision-Language-Action Models)](./hazardarena_evaluating_semantic_safety_in_vision_language_action_models_dissection.md)
