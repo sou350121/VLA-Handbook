@@ -74,7 +74,7 @@
 
 > 上方保留人工导读与主题分组。本节列出本目录内全部 Git 已追踪 Markdown 文件，包含综述与索引，不含 README。按文件路径排序。
 
-**共 56 份文档。**
+**共 57 份文档。**
 
 - [MoGAP：用运动引导的非对称预测把视频扩散模型适配成机器人策略（Adapting Video Models for Robot Control via Motion-guided Asymmetric Prediction）](./adapting_video_models_for_robot_control_via_motion_guided_as_dissection.md)
 - [AEGIS：物理 AI 的備份反射機制 (A Backup Reflex for Physical AI)](./aegis_a_backup_reflex_for_physical_ai_dissection.md)
@@ -109,6 +109,7 @@
 - [Isaac Lab: GPU 加速的多模态机器人学习仿真框架](./isaac_lab.md)
 - [迭代组合式数据生成用于机器人控制 (Iterative Compositional Data Generation for Robot Control)](./iterative_compositional_data_generation_for_robot_control_dissection.md)
 - [JitterVLA：面向 VLA 驱动机器人操作运动质量的回放基准 (JitterVLA: A Replay Benchmark for Motion Quality in VLA-Driven Human-Robot Manipulation)](./jittervla_a_replay_benchmark_for_motion_quality_in_vla_drive_dissection.md)
+- [从单条视频学习“去哪里”：未见多房间布局中的移动操作泛化 (Knowing Where to Go: Generalizing Mobile Manipulation to Unseen Environments from a Single Video)](./knowing_where_to_go_generalizing_mobile_manipulation_to_unse_dissection.md)
 - [学习真实杂乱场景中的接触表示以实现通用机器人抓取 (Learning Contact Representations in Real-World Clutter for Universal Robotic Grasping)](./learning_contact_representations_in_real_world_clutter_for_u_dissection.md)
 - [用接触力旋量把人类示范迁移到灵巧操作策略 (Learning Dexterous Manipulation Using Contact Wrench Guidance From Human Demonstration)](./learning_dexterous_manipulation_using_contact_wrench_guidanc_dissection.md)
 - [仅凭本体感知实现灵巧手内操作：本体感知 Transformer (Learning Robust Dexterous In-Hand Manipulation from Joint Sensors with Proprioceptive Transformer)](./learning_robust_dexterous_in_hand_manipulation_from_joint_se_dissection.md)
