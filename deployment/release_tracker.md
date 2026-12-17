@@ -307,3 +307,4 @@
 | 2026-12-07 | NVIDIA Robotics | product | NVIDIA在NeurIPS 2026上展示面向更快智能体、更聪明机器人的开放模型与工具，包括机器人视觉语言动作模型Alpamayo 2 Edge、人形操作世界动作模型GR00T 2以及Cosmos物理AI平台相关研究。 | ⚡ | news | https://blogs.nvidia.com/blog/neurips-open-models-research/?nvid=nv-csfg-680379 |
 | 2026-12-11 | LimX Dynamics | product | 逐际动力发布 TRON 2 Perception Kit 与 Autonomous Mobile Manipulation Kit 的快速入门指南，涵盖建图、重定位、自主导航及机械臂自主移动操作流程。 | 🔧 | news | https://www.limxdynamics.com/ko/documents/919193849354653696#1 |
 | 2026-12-15 | Genesis | sim | v1.6.0 released |  | github_release | https://github.com/Genesis-Embodied-AI/genesis-world/releases/tag/v1.6.0 |
+| 2026-12-16 | MuJoCo | sim | 4.2.0 released |  | github_release | https://github.com/google-deepmind/mujoco/releases/tag/4.2.0 |
