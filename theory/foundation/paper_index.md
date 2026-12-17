@@ -671,6 +671,7 @@
 | Real-Time VLAs with World Model Foresight | [link](https://arxiv.org/abs/2612.17132) | [世界模型] 🔧 daily 2026-12-11 |
 | MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos | [link](https://arxiv.org/abs/2612.16918) | [VLA后训] 🔧 daily 2026-12-11 |
 | Knowing Where to Go: Generalizing Mobile Manipulation to Unseen Environments from a Single Video | [link](https://arxiv.org/abs/2612.24470) | 🔧 daily 2026-12-16 |
+| Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos | [link](https://arxiv.org/abs/2612.25745) | 🔧 daily 2026-12-17 |
 
 ### 動作生成
 
@@ -785,6 +786,10 @@
 | Rethinking Exploration in Online RL with Diffusion-Based Robot Policies | [link](https://arxiv.org/abs/2612.17766) | [RL] 🔧 daily 2026-12-14 |
 | LAXE: Learning a Unified Latent Action Space across Embodiments | [link](https://arxiv.org/abs/2612.17745) | [世界模型] 🔧 daily 2026-12-14 |
 | A Few Minutes of Robot Motion Make Location Words Usable for a VLA | [link](https://arxiv.org/abs/2612.23524) | [VLA后训] 🔧 daily 2026-12-16 |
+| Leaping Beyond the Teacher via Reinforced On-Policy Distillation for Robotic Manipulation | [link](https://arxiv.org/abs/2612.26675) | [RL] 🔧 daily 2026-12-17 |
+| Demonstration-Free VLA Adaptation by Inferring Actions from Task-Agnostic Probing | [link](https://arxiv.org/abs/2612.25949) | 🔧 daily 2026-12-17 |
+| Rethinking High-Fidelity View Synthesis: Simple Homography Augmentation for Viewpoint-Robust VLAs | [link](https://arxiv.org/abs/2612.25825) | 🔧 daily 2026-12-17 |
+| ADAPT-M: Adaptive Observation-Conditioned Priors for Multi-Task Robotic Manipulation | [link](https://arxiv.org/abs/2612.25728) | 🔧 daily 2026-12-17 |
 
 ### 數據
 
