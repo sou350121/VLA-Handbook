@@ -53,7 +53,7 @@
 
 > 上方保留人工导读与主题分组。本节列出本目录内全部 Git 已追踪 Markdown 文件，包含综述与索引，不含 README。按文件路径排序。
 
-**共 134 份文档。**
+**共 135 份文档。**
 
 - [3DROID：可渲染 3D Gaussian 機器人數據集與逐場景可靠性度量 (3DROID: A Renderable 3D Gaussian Dataset with Measured Per-Scene Reliability)](./3droid_a_renderable_3d_gaussian_dataset_with_measured_per_sc_dissection.md)
 - [生物物理線蟲神經環路作為視覺魯棒機器人操作的「任務無關動力學核心」 (A Biophysically Detailed C. elegans Circuit as a Task-Agnostic Dynamical Core for Visually Robust Robot Manipulation)](./a_biophysically_detailed_c_elegans_circuit_as_a_task_agnosti_dissection.md)
@@ -136,6 +136,7 @@
 - [把历史写进权重：流式视频的长期记忆内化 (Memory as Weights: Internalizing Long-Term History for Streaming Videos)](./memory_as_weights_internalizing_long_term_history_for_stream_dissection.md)
 - [前史记忆：人形 Loco-Manipulation 的对象事件关键帧记忆 (Memory before Goal: Role of Pre-History Memory for Humanoid Loco-Manipulation)](./memory_before_goal_role_of_pre_history_memory_for_humanoid_l_dissection.md)
 - [免整理记忆：为机器人策略学习多流潜在记忆 (Memory Without Curation: Learning Multi-Stream Latent Memory for Robot Policies)](./memory_without_curation_learning_multi_stream_latent_memory_dissection.md)
+- [MOSAIC：后置绑定机器人操作评测与稀疏历史检索 (MOSAIC: Benchmarking Late-Bound Robotic Manipulation)](./mosaic_benchmarking_late_bound_robotic_manipulation_dissection.md)
 - [分階段操作：以行為相位解耦實現類人機器人操作 (Move-Then-Operate: Behavioral Phasing for Human-Like Robotic Manipulation)](./move_then_operate_behavioral_phasing_for_human_like_robotic_dissection.md)
 - [ODE Policy：把动作建模成连续动力学，而非动作序列 (ODE Policy: Robot Learning via Action Dynamics, Not Actions)](./ode_policy_robot_learning_via_action_dynamics_not_actions_dissection.md)
 - [ODEAction：从预测动作块到连续演化动作（ODEAction: From Predicting Chunks to Evolving Actions）](./odeaction_from_predicting_chunks_to_evolving_actions_dissection.md)
