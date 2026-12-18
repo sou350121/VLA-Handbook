@@ -90,7 +90,7 @@
 
 > 上方保留人工导读与主题分组。本节列出本目录内全部 Git 已追踪 Markdown 文件，包含综述与索引，不含 README。按文件路径排序。
 
-**共 119 份文档。**
+**共 120 份文档。**
 
 - [AcceRL：面向 VLA 的分布式异步强化学习与世界模型框架 (AcceRL: A Distributed Asynchronous Reinforcement Learning and World Model Framework for Vision-Language-Action Models)](./accerl_a_distributed_asynchronous_reinforcement_learning_and_dissection.md)
 - [AeroAct: 动作中心世界-动作模型用于语言条件四旋翼飞行 (AeroAct: Action-Centered World-Action Models for Language-Conditioned Quadrotor Flight)](./aeroact_action_centered_world_action_models_for_language_con_dissection.md)
@@ -178,6 +178,7 @@
 - [SoMA：面向软体机器人操作的 Real-to-Sim 神经模拟器 (SoMA: A Real-to-Sim Neural Simulator for Robotic Soft-body Manipulation)](./soma_a_real_to_sim_neural_simulator_for_robotic_soft_body_ma_dissection.md)
 - [StageWAM：联合嵌入阶段预测的世界-动作模型 (StageWAM: Joint-Embedding Stage Prediction for World-Action Models in Robot Manipulation)](./stagewam_joint_embedding_stage_prediction_for_world_action_m_dissection.md)
 - [SWEET：用图像编辑做稀疏世界模型 (SWEET: Sparse World Modeling with Image Editing for Embodied Task Execution)](./sweet_sparse_world_modeling_with_image_editing_for_embodied_dissection.md)
+- [SwiftWAM：从零训练的滚动多时域 latent 世界动作模型 (SwiftWAM: Rolling Multi-Horizon Latent World-Action Models from Scratch for Real-Time Manipulation)](./swiftwam_rolling_multi_horizon_latent_world_action_models_fr_dissection.md)
 - [Sword: 风格鲁棒的世界模型模拟器 (Sword: Style-Robust World Models as Simulators via Dynamic Latent Bootstrapping for VLA Policy Post-Training)](./sword_style_robust_world_models_as_simulators_via_dynamic_la_dissection.md)
 - [机器人"照镜子"学会模拟自己：从单目视频到运动学自模型](./teaching_robots_build_simulations_of_themselves_self_model_dissection.md)
 - [潛在世界模型的規劃極限 (The Planning Limits of Latent World Models)](./the_planning_limits_of_latent_world_models_dissection.md)
