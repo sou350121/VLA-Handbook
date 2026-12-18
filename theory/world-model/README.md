@@ -90,7 +90,7 @@
 
 > 上方保留人工导读与主题分组。本节列出本目录内全部 Git 已追踪 Markdown 文件，包含综述与索引，不含 README。按文件路径排序。
 
-**共 120 份文档。**
+**共 121 份文档。**
 
 - [AcceRL：面向 VLA 的分布式异步强化学习与世界模型框架 (AcceRL: A Distributed Asynchronous Reinforcement Learning and World Model Framework for Vision-Language-Action Models)](./accerl_a_distributed_asynchronous_reinforcement_learning_and_dissection.md)
 - [AeroAct: 动作中心世界-动作模型用于语言条件四旋翼飞行 (AeroAct: Action-Centered World-Action Models for Language-Conditioned Quadrotor Flight)](./aeroact_action_centered_world_action_models_for_language_con_dissection.md)
@@ -158,6 +158,7 @@
 - [1X World Model（1XWM）：把“视频世界模型”用在人形 NEO 上](./one_x_world_model.md)
 - [基于本体 grounding 的世界模型：物理 AI 系统的故障诊断与闭环修复 (Ontology-Grounded World Models for Failure Diagnosis and Closed-Loop Repair in Physical AI Systems)](./ontology_grounded_world_models_for_failure_diagnosis_and_clo_dissection.md)
 - [克服动作可控世界模型中的统计偏差 (Overcoming Statistical Bias in Action-Controllable World Models)](./overcoming_statistical_bias_in_action_controllable_world_mod_dissection.md)
+- [Pelican-Sim 2.0：面向开放世界具身交互的统一世界模型仿真器 (Pelican-Sim 2.0: A Unified World Model Simulator for Open-World Embodied Interaction)](./pelican_sim_20_a_unified_world_model_simulator_for_open_worl_dissection.md)
 - [PhyLatent：为 JEPA 世界模型学习动力学相关表示 (PhyLatent: Learning Dynamics-Relevant Representations for JEPA World Models)](./phylatent_learning_dynamics_relevant_representations_for_jep_dissection.md)
 - [PhysMem: 测试时物理记忆扩展 (Scaling Test-time Physical Memory for Robot Manipulation)](./physmem_scaling_test_time_physical_memory_for_robot_manipula_dissection.md)
 - [PLaW-VLA：面向视觉-语言-动作策略的预测性潜在世界建模 (Predictive Latent World Modeling for Vision-Language-Action Policies)](./plaw_vla_predictive_latent_world_modeling_for_vision_languag_dissection.md)
