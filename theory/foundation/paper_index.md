@@ -672,6 +672,7 @@
 | MiDiVLA: Pretraining Vision-Language-Action Models with Multi-Scale Decoupled Latent Actions from Internet Videos | [link](https://arxiv.org/abs/2612.16918) | [VLA后训] 🔧 daily 2026-12-11 |
 | Knowing Where to Go: Generalizing Mobile Manipulation to Unseen Environments from a Single Video | [link](https://arxiv.org/abs/2612.24470) | 🔧 daily 2026-12-16 |
 | Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos | [link](https://arxiv.org/abs/2612.25745) | 🔧 daily 2026-12-17 |
+| DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising | [link](https://arxiv.org/abs/2612.29037) | 🔧 daily 2026-12-18 |
 
 ### 動作生成
 
@@ -790,6 +791,8 @@
 | Demonstration-Free VLA Adaptation by Inferring Actions from Task-Agnostic Probing | [link](https://arxiv.org/abs/2612.25949) | 🔧 daily 2026-12-17 |
 | Rethinking High-Fidelity View Synthesis: Simple Homography Augmentation for Viewpoint-Robust VLAs | [link](https://arxiv.org/abs/2612.25825) | 🔧 daily 2026-12-17 |
 | ADAPT-M: Adaptive Observation-Conditioned Priors for Multi-Task Robotic Manipulation | [link](https://arxiv.org/abs/2612.25728) | 🔧 daily 2026-12-17 |
+| What Your Policy Cannot See: Robot Data Curation via Observability Estimation | [link](https://arxiv.org/abs/2612.29411) | 🔧 daily 2026-12-18 |
+| One Space, Dynamically Many Detectors: OOD and Few-Shot Detection of Adversarial Inputs to VLA Policies, Toward Self-Evolving Robot Defenses | [link](https://arxiv.org/abs/2612.28459) | 🔧 daily 2026-12-18 |
 
 ### 數據
 
@@ -907,6 +910,7 @@
 | Dataset as Policy: Generalizing Dexterity through Agentic Composition | [link](https://tldr.takara.ai/p/2612.14378) | 🎯 tactile \| 🔧 daily 2026-12-11 |
 | Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors | [link](https://arxiv.org/abs/2612.24864) | 🎯 tactile \| 🔧 daily 2026-12-16 |
 | UViP: Learning Action-Aligned Sensor Utility for Adaptive Visuotactile Manipulation | [link](https://arxiv.org/abs/2612.23979) | 🎯 tactile \| 🔧 daily 2026-12-16 |
+| Acoustic-Video Perception for Robot Manipulation with Occluded Contact Dynamics | [link](https://arxiv.org/abs/2612.28126) | 🎯 tactile \| 🔧 daily 2026-12-18 |
 
 ### 其他
 
@@ -935,3 +939,4 @@
 | EgoGeneralist: Unifying Egocentric Action-Video Tasks through Video-Native Modeling | [link](https://tldr.takara.ai/p/2611.08477) | [世界模型] 📖 daily 2026-11-07 |
 | InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning | [link](https://arxiv.org/abs/2612.04415) | [RL] 🔧 daily 2026-12-04 |
 | Support-Constrained RL Enables Real-World Policy Improvement without Real-World Experience | [link](https://arxiv.org/abs/2606.27475) | [RL] 🔧 daily 2026-12-14 |
+| Improving Generalist Policies via Contrastive Flow at Test-Time | [link](https://arxiv.org/abs/2612.27445) | 🔧 daily 2026-12-18 |
