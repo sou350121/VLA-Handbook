@@ -188,19 +188,17 @@
 
 ---
 
-## 7. 框架采纳度信号（2026-12-04 快照）
+## 7. 框架采纳度信号（2026-12-18 快照）
 
 | 框架 | 7d Issues | 采纳阶段 | DFI | 信号 |
 |------|-----------|---------|-----|------|
-| **lerobot** | 48 | 早期探索 | 0.05 (low) | 主要摩擦: deploy |
-| **isaaclab** | 39 | 早期探索 | 0.02 (low) | 主要摩擦: train |
-| **gr00t** | 11 | 早期探索 | 0.14 (low) | 主要摩擦: deploy |
-| **genesis** | 11 | 混合 | 0.00 (low) | 主要摩擦: deploy |
-| **mujoco** | 8 | 混合 | 0.14 (low) | 主要摩擦: install |
-| **maniskill** | 6 | 早期探索 | 0.09 (low) | 主要摩擦: data |
-| **openpi** | 3 | 早期探索 | 0.20 (low) | 主要摩擦: deploy |
-| **libero** | 1 | 混合 | 0.10 (low) | 主要摩擦: data |
-| **openvla** | 0 | **停滞** | 0.00 (low) | 几乎无活动 |
+| **genesis** | 97 | 早期探索 | 0.02 (low) | 主要摩擦: hardware |
+| **isaaclab** | 44 | 早期探索 | 0.02 (low) | 主要摩擦: install |
+| **lerobot** | 20 | 早期探索 | 0.05 (low) | 主要摩擦: deploy |
+| **openpi** | 2 | 早期探索 | 0.15 (low) | 主要摩擦: deploy |
+| **openvla** | 2 | 生产部署 | 0.15 (low) | 主要摩擦: train |
+| **gr00t** | 2 | 混合 | 0.00 (low) | 主要摩擦: deploy |
+| **maniskill** | 2 | 混合 | 0.23 (low) | 主要摩擦: hardware |
 | **rdt** | 0 | **停滞** | 0.00 (low) | 几乎无活动 |
 | **octo** | 0 | **停滞** | 0.00 (low) | 几乎无活动 |
 | **magma** | 0 | **停滞** | 0.00 (low) | 几乎无活动 |
@@ -209,15 +207,17 @@
 | **act** | 0 | **停滞** | 0.00 (low) | 几乎无活动 |
 | **aloha** | 0 | **停滞** | 0.00 (low) | 几乎无活动 |
 | **diffpol** | 0 | **停滞** | 0.00 (low) | 几乎无活动 |
+| **mujoco** | 0 | **停滞** | 0.00 (low) | 几乎无活动 |
+| **libero** | 0 | **停滞** | 0.00 (low) | 几乎无活动 |
 | **robosuite** | 0 | **停滞** | 0.00 (low) | 几乎无活动 |
 | **simplerenv** | 0 | **停滞** | 0.00 (low) | 几乎无活动 |
 | **unitree-rl** | 0 | **停滞** | 0.00 (low) | 几乎无活动 |
 | **gello** | 0 | **停滞** | 0.00 (low) | 几乎无活动 |
 
-> 数据来源: Pulsar GitHub Issues Sensor, 127 issues analyzed in 7-day window
+> 数据来源: Pulsar GitHub Issues Sensor, 169 issues analyzed in 7-day window
 
 ---
 
 *本文档由 Pulsar GitHub Issues Sensor 自动采集 + 人工蒸馏。Issue 链接为 evidence，可直接点击查看原始讨论。*
 
-*最后更新: 2026-12-04*
+*最后更新: 2026-12-18*
