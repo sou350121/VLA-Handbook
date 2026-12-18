@@ -398,3 +398,4 @@ FastUMI Pro 是从学术界 FastUMI 升级而来的工业级、无本体数据�
 | 2026-12-08 | ⚡ | Xpeng Robotics | 小鹏在司庆报道中重申规划：预计2027年1月IRON进入硬件量产阶段，第一季度以导购身份进入部分门店实习，第二季度正式对外发布，2027年下半年全球上市。 | 该时间表为规划性表述，若按期推进，IRON将从展示演示转向门店商业化岗位；目前仍处于量产准备阶段。 | [来源](https://www.xiaopeng.com/news/company_news/5632.html) |
 | 2026-12-01 | 🔧 | Xpeng Robotics | 11月交付公告回顾：IRON在第八届小鹏科技日登台演讲并与超2000名观众现场自由交流互动、全程无遥控操作，随后在广州车展正式“上岗”承担迎宾接待、展区导览与车辆讲解。 | 影响尚待验证。 | [来源](https://www.xiaopeng.com/news/company_news/5629.html) |
 | 2026-12-11 | 🔧 | LimX Dynamics | 逐际动力发布 TRON 2 Perception Kit 与 Autonomous Mobile Manipulation Kit 的快速入门指南，涵盖建图、重定位、自主导航及机械臂自主移动操作流程。 | 影响尚待验证。 | [来源](https://www.limxdynamics.com/ko/documents/919193849354653696#1) |
+| 2026-12-17 | 🔧 | Deep Robotics | 云深处科技产品页介绍山猫P50轮足机器人，称其全地形负载可达70kg、空载续航可达40km（6h）、70kg有效负载续航可达30km（4h），极限速度超10m/s，可攀爬阶高25cm、坡度45°的工业楼梯并翻越1m高台。 | 该页面为产品参数披露，未说明发布时间或交付情况；若参数属实，重载与长续航组合面向工业运维、应急消防等场景的作业效率提升（推测）。 | [来源](https://www.deeprobotics.cn/products/detail/11.html) |
