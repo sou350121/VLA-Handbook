@@ -66,7 +66,7 @@
 
 > 上方保留人工导读与主题分组。本节列出本目录内全部 Git 已追踪 Markdown 文件，包含综述与索引，不含 README。按文件路径排序。
 
-**共 54 份文档。**
+**共 55 份文档。**
 
 - [动作生成范式详解 (Action Representations &amp; Generation)](./action_representations.md)
 - [动作到动作流匹配 (Action-to-Action Flow Matching)](./action_to_action_flow_matching_dissection.md)
@@ -101,6 +101,7 @@
 - [噪声空间归因与分块边界伪影控制 (Noise-Space Attribution and Control of Chunk-Boundary Artifact)](./noise_space_attribution_and_control_of_chunk_boundary_artifa_dissection.md)
 - [OMP：单步均值流策略与方向对齐 (One-step MeanFlow Policy with Directional Alignment)](./omp_one_step_meanflow_policy_with_directional_alignment_dissection.md)
 - [ORCHID：分层扩散策略的在线自训练共适应 (Online Self-Training for Co-Adaptation in Hierarchical Diffusion Policies)](./online_self_training_for_co_adaptation_in_hierarchical_diffu_dissection.md)
+- [结果还是过程？Flow-Matching VLA 策略的监督选择 (Outcome or Process? Rethinking Supervision for Flow-Matching VLA Policies)](./outcome_or_process_rethinking_supervision_for_flow_matching_dissection.md)
 - [Pi0 (π0) 代码解构：Flow Matching for VLA](./pi0_flow_matching.md)
 - [Pixel Motion Diffusion is What We Need for Robot Control (DAWN)](./pixel_motion_diffusion_is_what_we_need_for_robot_control_dissection.md)
 - [势函数引导的 Flow Matching 用于 VLA 策略优化 (Potential-Guided Flow Matching for Vision-Language-Action Policy Improvement)](./potential_guided_flow_matching_for_vision_language_action_po_dissection.md)
