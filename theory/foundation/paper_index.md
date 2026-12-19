@@ -793,6 +793,7 @@
 | ADAPT-M: Adaptive Observation-Conditioned Priors for Multi-Task Robotic Manipulation | [link](https://arxiv.org/abs/2612.25728) | 🔧 daily 2026-12-17 |
 | What Your Policy Cannot See: Robot Data Curation via Observability Estimation | [link](https://arxiv.org/abs/2612.29411) | 🔧 daily 2026-12-18 |
 | One Space, Dynamically Many Detectors: OOD and Few-Shot Detection of Adversarial Inputs to VLA Policies, Toward Self-Evolving Robot Defenses | [link](https://arxiv.org/abs/2612.28459) | 🔧 daily 2026-12-18 |
+| WAMology: What Matters in World Action Modeling | [link](https://tldr.takara.ai/p/2612.29375) | 🔧 daily 2026-12-19 |
 
 ### 數據
 
@@ -838,6 +839,7 @@
 | Efficient Long-Horizon Vision-Language-Action Models via Static-Dynamic Disentanglement | [link](https://arxiv.org/abs/2602.03983) | 📖 daily 2026-02-10 |
 | FreqPolicy: Efficient Flow-based Visuomotor Policy via Frequency Consistency | [link](https://arxiv.org/abs/2506.08822) | 🔧 daily 2026-02-20 |
 | EdgeNav-QE: QLoRA Quantization and Dynamic Early Exit for LAM-based Navigation on Edge Devices | [link](https://arxiv.org/abs/2602.15836) | 🔧 daily 2026-02-20 |
+| Decoupled Latent Dynamics for Reconstruction-Free World Models | [link](https://tldr.takara.ai/p/2612.28582) | [世界模型] 📖 daily 2026-12-19 |
 
 ### Sim2Real
 
