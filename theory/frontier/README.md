@@ -53,7 +53,7 @@
 
 > 上方保留人工导读与主题分组。本节列出本目录内全部 Git 已追踪 Markdown 文件，包含综述与索引，不含 README。按文件路径排序。
 
-**共 138 份文档。**
+**共 139 份文档。**
 
 - [3DROID：可渲染 3D Gaussian 機器人數據集與逐場景可靠性度量 (3DROID: A Renderable 3D Gaussian Dataset with Measured Per-Scene Reliability)](./3droid_a_renderable_3d_gaussian_dataset_with_measured_per_sc_dissection.md)
 - [生物物理線蟲神經環路作為視覺魯棒機器人操作的「任務無關動力學核心」 (A Biophysically Detailed C. elegans Circuit as a Task-Agnostic Dynamical Core for Visually Robust Robot Manipulation)](./a_biophysically_detailed_c_elegans_circuit_as_a_task_agnosti_dissection.md)
@@ -140,6 +140,7 @@
 - [免整理记忆：为机器人策略学习多流潜在记忆 (Memory Without Curation: Learning Multi-Stream Latent Memory for Robot Policies)](./memory_without_curation_learning_multi_stream_latent_memory_dissection.md)
 - [MOSAIC：后置绑定机器人操作评测与稀疏历史检索 (MOSAIC: Benchmarking Late-Bound Robotic Manipulation)](./mosaic_benchmarking_late_bound_robotic_manipulation_dissection.md)
 - [分階段操作：以行為相位解耦實現類人機器人操作 (Move-Then-Operate: Behavioral Phasing for Human-Like Robotic Manipulation)](./move_then_operate_behavioral_phasing_for_human_like_robotic_dissection.md)
+- [Native-RUA：让 VLM 直接“使用机器人”而非只输出动作策略 (Native-RUA: Learning to Use Robots Beyond Action Policies)](./native_rua_learning_to_use_robots_beyond_action_policies_dissection.md)
 - [ODE Policy：把动作建模成连续动力学，而非动作序列 (ODE Policy: Robot Learning via Action Dynamics, Not Actions)](./ode_policy_robot_learning_via_action_dynamics_not_actions_dissection.md)
 - [ODEAction：从预测动作块到连续演化动作（ODEAction: From Predicting Chunks to Evolving Actions）](./odeaction_from_predicting_chunks_to_evolving_actions_dissection.md)
 - [智能体式操作策略：将通用智能体接入控制环的 AMP1（On Agentic Manipulation Policies）](./on_agentic_manipulation_policies_dissection.md)
