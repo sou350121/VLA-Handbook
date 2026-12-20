@@ -53,7 +53,7 @@
 
 > 上方保留人工导读与主题分组。本节列出本目录内全部 Git 已追踪 Markdown 文件，包含综述与索引，不含 README。按文件路径排序。
 
-**共 140 份文档。**
+**共 141 份文档。**
 
 - [3DROID：可渲染 3D Gaussian 機器人數據集與逐場景可靠性度量 (3DROID: A Renderable 3D Gaussian Dataset with Measured Per-Scene Reliability)](./3droid_a_renderable_3d_gaussian_dataset_with_measured_per_sc_dissection.md)
 - [生物物理線蟲神經環路作為視覺魯棒機器人操作的「任務無關動力學核心」 (A Biophysically Detailed C. elegans Circuit as a Task-Agnostic Dynamical Core for Visually Robust Robot Manipulation)](./a_biophysically_detailed_c_elegans_circuit_as_a_task_agnosti_dissection.md)
@@ -168,6 +168,7 @@
 - [动作专家该不该训练 VLM？动作 Token 监督与梯度路由 (Should the Action Expert Train the VLM? Action-Token Supervision and Gradient Routing in Mixture-of-Transformer VLAs)](./should_the_action_expert_train_the_vlm_action_token_supervis_dissection.md)
 - [SlotVLA：用物体-关系槽位替代稠密 Token 的机器人操作表征 (SlotVLA: Towards Modeling of Object-Relation Representations in Robotic Manipulation)](./slotvla_towards_modeling_of_object_relation_representations_dissection.md)
 - [SpatialVAM: 空间感知多视图视频扩散作为数据高效的机器人策略 (Spatial-Aware Multi-View Video Diffusion as a Data-Efficient Robot Policy)](./spatialvamspatial_aware_multi_view_video_diffusion_as_a_data_dissection.md)
+- [ST-ICL：从单条示教做时空 In-Context 学习 (ST-ICL: Spatiotemporal In-Context Learning from Demonstrations for Robotic Manipulation)](./st_icl_spatiotemporal_in_context_learning_from_demonstration_dissection.md)
 - [StaMo：从紧凑状态表示无监督学习可泛化机器人运动 / StaMo: Unsupervised Learning of Generalizable Robot Motion from Compact State Representation](./stamo_unsupervised_learning_of_generalizable_robot_motion_fr_dissection.md)
 - [砍掉皮层也能“打架求偶”：皮层下才是行为与状态调控的主战场（Ann Kennedy 对谈要点）](./subcortical_control_knobs_neuropeptides_temporality.md)
 - [精密 System 0 如何放大 System 2：SuperServo 论文拆解 (SuperServo: How Can Precise System 0 Empower System 2 for Robotics?)](./superservo_how_can_precise_system_0_empower_system_2_for_rob_dissection.md)
