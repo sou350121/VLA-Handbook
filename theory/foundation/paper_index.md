@@ -794,6 +794,7 @@
 | What Your Policy Cannot See: Robot Data Curation via Observability Estimation | [link](https://arxiv.org/abs/2612.29411) | 🔧 daily 2026-12-18 |
 | One Space, Dynamically Many Detectors: OOD and Few-Shot Detection of Adversarial Inputs to VLA Policies, Toward Self-Evolving Robot Defenses | [link](https://arxiv.org/abs/2612.28459) | 🔧 daily 2026-12-18 |
 | WAMology: What Matters in World Action Modeling | [link](https://tldr.takara.ai/p/2612.29375) | 🔧 daily 2026-12-19 |
+| SpikeWAM: Spiking World-Action Model for Efficient Closed-Loop Planning | [link](https://tldr.takara.ai/p/2612.28804) | 📖 daily 2026-12-20 |
 
 ### 數據
 
