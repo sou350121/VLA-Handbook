@@ -68,9 +68,10 @@
 
 > 上方保留人工导读与主题分组。本节列出本目录内全部 Git 已追踪 Markdown 文件，包含综述与索引，不含 README。按文件路径排序。
 
-**共 25 份文档。**
+**共 26 份文档。**
 
 - [3D 优先：从 VGA 和 Spark 2.0 看具身智能的下一个表征革命](./3d_first_principle_vga_spark_embodied_representation_revolution.md)
+- [声学-视频感知：让机器人看见被遮挡的接触动力学 (Acoustic-Video Perception for Robot Manipulation with Occluded Contact Dynamics)](./acoustic_video_perception_for_robot_manipulation_with_occlud_dissection.md)
 - [ArtPro: 基于运动提议自适应整合的关节物体自监督重建 (ArtPro: Self-Supervised Articulated Object Reconstruction with Adaptive Integration of Mobility Proposals)](./artpro_self_supervised_articulated_object_reconstruction_wit_dissection.md)
 - [潜入场景：通过焦点计划生成打破视觉语言决策中的感知瓶颈 (Dive into the Scene: Breaking the Perceptual Bottleneck in Vision-Language Decision Making via Focus Plan Generation)](./dive_into_the_scene_breaking_the_perceptual_bottleneck_in_vi_dissection.md)
 - [DKT: 基于视频扩散先验的透明物体感知 (Diffusion Knows Transparency)](./dkt_transparency_perception.md)
