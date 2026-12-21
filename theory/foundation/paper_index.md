@@ -795,6 +795,9 @@
 | One Space, Dynamically Many Detectors: OOD and Few-Shot Detection of Adversarial Inputs to VLA Policies, Toward Self-Evolving Robot Defenses | [link](https://arxiv.org/abs/2612.28459) | 🔧 daily 2026-12-18 |
 | WAMology: What Matters in World Action Modeling | [link](https://tldr.takara.ai/p/2612.29375) | 🔧 daily 2026-12-19 |
 | SpikeWAM: Spiking World-Action Model for Efficient Closed-Loop Planning | [link](https://tldr.takara.ai/p/2612.28804) | 📖 daily 2026-12-20 |
+| One Advantage, Many Denoising Steps: Credit Assignment in Flow-VLA Reinforcement Learning | [link](https://arxiv.org/abs/2612.30083) | [RL] 🔧 daily 2026-12-21 |
+| ManiCycle: Closing the Loop on Policy Self-Improvement with Weight Editing | [link](https://arxiv.org/abs/2612.30834) | [VLA后训] 🔧 daily 2026-12-21 |
+| RoLT: Robot Learning with Text | [link](https://arxiv.org/abs/2612.30082) | 🔧 daily 2026-12-21 |
 
 ### 數據
 
@@ -914,6 +917,8 @@
 | Camera is All You Need: Teaching VLA Contact-rich Manipulation without Force Sensors | [link](https://arxiv.org/abs/2612.24864) | 🎯 tactile \| 🔧 daily 2026-12-16 |
 | UViP: Learning Action-Aligned Sensor Utility for Adaptive Visuotactile Manipulation | [link](https://arxiv.org/abs/2612.23979) | 🎯 tactile \| 🔧 daily 2026-12-16 |
 | Acoustic-Video Perception for Robot Manipulation with Occluded Contact Dynamics | [link](https://arxiv.org/abs/2612.28126) | 🎯 tactile \| 🔧 daily 2026-12-18 |
+| TacFRS: Plug-in Flow Reversal for High-Frequency Tactile Revision of VLA Models | [link](https://arxiv.org/abs/2612.30045) | 🎯 tactile \| 🔧 daily 2026-12-21 |
+| DexPrism: Decoupling Demonstration Futures into Latent Anticipation and Flow Correction for Dexterous VLAs | [link](https://arxiv.org/abs/2612.29869) | 🎯 tactile \| 🔧 daily 2026-12-21 |
 
 ### 其他
 
