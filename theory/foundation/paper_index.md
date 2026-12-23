@@ -673,6 +673,7 @@
 | Knowing Where to Go: Generalizing Mobile Manipulation to Unseen Environments from a Single Video | [link](https://arxiv.org/abs/2612.24470) | 🔧 daily 2026-12-16 |
 | Web-VLA: Pretraining Generalist Vision-Language-Action Models on In-the-Wild Internet Videos | [link](https://arxiv.org/abs/2612.25745) | 🔧 daily 2026-12-17 |
 | DirectAct: Action Experts Can Just Predict the Action Chunk without Denoising | [link](https://arxiv.org/abs/2612.29037) | 🔧 daily 2026-12-18 |
+| PlanSpan: Learning Adaptive Execution Horizons for Vision-Language-Action Models | [link](https://arxiv.org/abs/2612.36206) | 🔧 daily 2026-12-23 |
 
 ### 動作生成
 
@@ -798,6 +799,7 @@
 | One Advantage, Many Denoising Steps: Credit Assignment in Flow-VLA Reinforcement Learning | [link](https://arxiv.org/abs/2612.30083) | [RL] 🔧 daily 2026-12-21 |
 | ManiCycle: Closing the Loop on Policy Self-Improvement with Weight Editing | [link](https://arxiv.org/abs/2612.30834) | [VLA后训] 🔧 daily 2026-12-21 |
 | RoLT: Robot Learning with Text | [link](https://arxiv.org/abs/2612.30082) | 🔧 daily 2026-12-21 |
+| PipeKV: Low-Latency Inference for Flow-Matching Robot Policies via Progressive KV Refresh | [link](https://arxiv.org/abs/2612.37657) | 🔧 daily 2026-12-23 |
 
 ### 數據
 
@@ -919,6 +921,9 @@
 | Acoustic-Video Perception for Robot Manipulation with Occluded Contact Dynamics | [link](https://arxiv.org/abs/2612.28126) | 🎯 tactile \| 🔧 daily 2026-12-18 |
 | TacFRS: Plug-in Flow Reversal for High-Frequency Tactile Revision of VLA Models | [link](https://arxiv.org/abs/2612.30045) | 🎯 tactile \| 🔧 daily 2026-12-21 |
 | DexPrism: Decoupling Demonstration Futures into Latent Anticipation and Flow Correction for Dexterous VLAs | [link](https://arxiv.org/abs/2612.29869) | 🎯 tactile \| 🔧 daily 2026-12-21 |
+| ForceSteer: Force-Guided Noise and Compliance Steering for Real-World VLA Reinforcement Learning | [link](https://arxiv.org/abs/2612.37085) | 🎯 tactile \| 🔧 daily 2026-12-23 |
+| TouchICL: Efficient and Evolving Tactile In-Context Learning for Contact-Rich Robot Manipulation | [link](https://arxiv.org/abs/2612.37035) | 🎯 tactile \| 🔧 daily 2026-12-23 |
+| CAFT: Unified Tactile Encoding with Contact-Anchored Force over Time | [link](https://arxiv.org/abs/2612.36765) | 🎯 tactile \| 🔧 daily 2026-12-23 |
 
 ### 其他
 
