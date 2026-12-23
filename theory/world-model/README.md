@@ -90,7 +90,7 @@
 
 > 上方保留人工导读与主题分组。本节列出本目录内全部 Git 已追踪 Markdown 文件，包含综述与索引，不含 README。按文件路径排序。
 
-**共 123 份文档。**
+**共 124 份文档。**
 
 - [AcceRL：面向 VLA 的分布式异步强化学习与世界模型框架 (AcceRL: A Distributed Asynchronous Reinforcement Learning and World Model Framework for Vision-Language-Action Models)](./accerl_a_distributed_asynchronous_reinforcement_learning_and_dissection.md)
 - [AeroAct: 动作中心世界-动作模型用于语言条件四旋翼飞行 (AeroAct: Action-Centered World-Action Models for Language-Conditioned Quadrotor Flight)](./aeroact_action_centered_world_action_models_for_language_con_dissection.md)
@@ -103,6 +103,7 @@
 - [CoWorld-VLA：多专家世界模型中的思考式推理 (CoWorld-VLA: Thinking in a Multi-Expert World Model for Autonomous Driving)](./coworld_vla_thinking_in_a_multi_expert_world_model_for_auton_dissection.md)
 - [Ctrl-World × WorldArena：世界模型终于不只比“像不像”，而开始比“能不能真干活” (Ctrl-World &amp; WorldArena)](./ctrl_world_worldarena_embodied_world_model_benchmark_2026.md)
 - [DailyArt: 从单张静态图像发现关节结构 (DailyArt: Discovering Articulation from Single Static Images via Latent Dynamics)](./dailyart_discovering_articulation_from_single_static_images_dissection.md)
+- [解耦规划、再耦合控制：用世界模型做长程目标到达 (Decouple to Plan, Recouple to Control: Long Horizon Goal Reaching using a World Model)](./decouple_to_plan_recouple_to_control_long_horizon_goal_reach_dissection.md)
 - [DIAL：通过潜在世界建模解耦意图与动作的端到端 VLA (DIAL: Decoupling Intent and Action via Latent World Modeling for End-to-End VLA)](./dial_decoupling_intent_and_action_via_latent_world_modeling_dissection.md)
 - [把交互动力学蒸馏进单步去噪：DIDO 让世界行动模型跑得更快 (DIDO: Distilling Interaction-Centric Dynamics into One-Step Denoising for World Action Models)](./dido_distilling_interaction_centric_dynamics_into_one_step_d_dissection.md)
 - [世界-动作模型需要稠密世界上下文吗？面向 Action DiT 的 Progressive Sparse Forcing (Do World-Action Models Need Dense World Context? Progressive Sparse Forcing for Action DiTs)](./do_world_action_models_need_dense_world_context_progressive_dissection.md)
