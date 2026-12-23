@@ -90,7 +90,7 @@
 
 > 上方保留人工导读与主题分组。本节列出本目录内全部 Git 已追踪 Markdown 文件，包含综述与索引，不含 README。按文件路径排序。
 
-**共 122 份文档。**
+**共 123 份文档。**
 
 - [AcceRL：面向 VLA 的分布式异步强化学习与世界模型框架 (AcceRL: A Distributed Asynchronous Reinforcement Learning and World Model Framework for Vision-Language-Action Models)](./accerl_a_distributed_asynchronous_reinforcement_learning_and_dissection.md)
 - [AeroAct: 动作中心世界-动作模型用于语言条件四旋翼飞行 (AeroAct: Action-Centered World-Action Models for Language-Conditioned Quadrotor Flight)](./aeroact_action_centered_world_action_models_for_language_con_dissection.md)
@@ -105,6 +105,7 @@
 - [DailyArt: 从单张静态图像发现关节结构 (DailyArt: Discovering Articulation from Single Static Images via Latent Dynamics)](./dailyart_discovering_articulation_from_single_static_images_dissection.md)
 - [DIAL：通过潜在世界建模解耦意图与动作的端到端 VLA (DIAL: Decoupling Intent and Action via Latent World Modeling for End-to-End VLA)](./dial_decoupling_intent_and_action_via_latent_world_modeling_dissection.md)
 - [把交互动力学蒸馏进单步去噪：DIDO 让世界行动模型跑得更快 (DIDO: Distilling Interaction-Centric Dynamics into One-Step Denoising for World Action Models)](./dido_distilling_interaction_centric_dynamics_into_one_step_d_dissection.md)
+- [世界-动作模型需要稠密世界上下文吗？面向 Action DiT 的 Progressive Sparse Forcing (Do World-Action Models Need Dense World Context? Progressive Sparse Forcing for Action DiTs)](./do_world_action_models_need_dense_world_context_progressive_dissection.md)
 - [世界模型真的让机器人更强吗？——预测式具身智能评测基准综述 (Do World Models Make Better Robots? A Survey of Evaluation Benchmarks for Predictive Embodied Intelligence)](./do_world_models_make_better_robots_a_survey_of_evaluation_be_dissection.md)
 - [Dream.exe：视频生成模型能否"梦想"可执行的机器人操作？(Dream.exe: Can Video Generation Models Dream Executable Robot Manipulation?)](./dreamexe_can_video_generation_models_dream_executable_robot_dissection.md)
 - [DreamX-Phi 1.0：动作条件视频世界模型用于机器人操作 (DreamX-Phi 1.0: Action-Conditioned Video World Model for Robotic Manipulation)](./dreamx_phi_10_action_conditioned_video_world_model_for_robot_dissection.md)
