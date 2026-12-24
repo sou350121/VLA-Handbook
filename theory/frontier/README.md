@@ -53,7 +53,7 @@
 
 > 上方保留人工导读与主题分组。本节列出本目录内全部 Git 已追踪 Markdown 文件，包含综述与索引，不含 README。按文件路径排序。
 
-**共 147 份文档。**
+**共 148 份文档。**
 
 - [3DROID：可渲染 3D Gaussian 機器人數據集與逐場景可靠性度量 (3DROID: A Renderable 3D Gaussian Dataset with Measured Per-Scene Reliability)](./3droid_a_renderable_3d_gaussian_dataset_with_measured_per_sc_dissection.md)
 - [生物物理線蟲神經環路作為視覺魯棒機器人操作的「任務無關動力學核心」 (A Biophysically Detailed C. elegans Circuit as a Task-Agnostic Dynamical Core for Visually Robust Robot Manipulation)](./a_biophysically_detailed_c_elegans_circuit_as_a_task_agnosti_dissection.md)
@@ -168,6 +168,7 @@
 - [RoboCousin：构建你自己的双臂操作仿真游乐场 (RoboCousin: Build Your Own Simulation Playground for Robust Bimanual Robotic Manipulation)](./robocousin_build_your_own_simulation_playground_for_robust_b_dissection.md)
 - [RoboEvo²：harness 与策略协同演化的递归式机器人自我改进（RoboEvo²: Recursive Robot Self-Improvement via Harness–Policy Co-Evolution）](./roboevo2_recursive_robot_self_improvement_via_harness_policy_dissection.md)
 - [RoboIntervene：教机器人策略“何时接管、如何救回”的干预数据集（RoboIntervene: A Dataset for Learning When to Step In and How to Recover Robot Policy Execution）](./robointervene_a_dataset_for_learning_when_to_step_in_and_how_dissection.md)
+- [Roll-JEPA：压缩世界但不丢失控制 (Roll-JEPA: Compressing the World Without Losing Control)](./roll_jepa_compressing_the_world_without_losing_control_dissection.md)
 - [RoLT：用文本做机器人学习 (RoLT: Robot Learning with Text)](./rolt_robot_learning_with_text_dissection.md)
 - [RoSHI: 野外便携式全身动捕套装 (RoSHI: A Versatile Robot-oriented Suit for Human Data In-the-Wild)](./roshi_a_versatile_robot_oriented_suit_for_human_data_in_the_dissection.md)
 - [策略性扩展数据：通过偏差感知评估与数据采集学习机器人操作的组合泛化 (Scale Up Strategically: Learning Compositional Generalization via Bias-Aware Evaluation and Data Collection for Robotic Manipulation)](./scale_up_strategically_learning_compositional_generalization_dissection.md)
