@@ -53,7 +53,7 @@
 
 > 上方保留人工导读与主题分组。本节列出本目录内全部 Git 已追踪 Markdown 文件，包含综述与索引，不含 README。按文件路径排序。
 
-**共 148 份文档。**
+**共 149 份文档。**
 
 - [3DROID：可渲染 3D Gaussian 機器人數據集與逐場景可靠性度量 (3DROID: A Renderable 3D Gaussian Dataset with Measured Per-Scene Reliability)](./3droid_a_renderable_3d_gaussian_dataset_with_measured_per_sc_dissection.md)
 - [生物物理線蟲神經環路作為視覺魯棒機器人操作的「任務無關動力學核心」 (A Biophysically Detailed C. elegans Circuit as a Task-Agnostic Dynamical Core for Visually Robust Robot Manipulation)](./a_biophysically_detailed_c_elegans_circuit_as_a_task_agnosti_dissection.md)
@@ -203,5 +203,6 @@
 - [「你的機器人是在謊言上訓練的」：機械臂操作中的碰撞網格投毒攻擊 (Collision Mesh Poisoning Attacks on Robotic Manipulation)](./your_robot_was_trained_on_a_lie_collision_mesh_poisoning_att_dissection.md)
 - [你有一张金票：用单个噪声向量提升生成式机器人策略 (You've Got a Golden Ticket: Improving Generative Robot Policies With A Single Noise Vector)](./youve_got_a_golden_ticket_improving_generative_robot_policie_dissection.md)
 - [Zetta ζ：高效闭环具身 Harness 实现物理智能自我进化 (Zetta ζ: An Efficient Closed-Loop Embodied Harness for Self-Evolving Physical Intelligence)](./zetta_zeta_an_efficient_closed_loop_embodied_harness_for_sel_dissection.md)
+- [Zeva：面向可泛化具身操作的情境内因果学习（Zeva: In-Context Causal Learning for Generalizable Embodied Manipulation）](./zeva_in_context_causal_learning_for_generalizable_embodied_m_dissection.md)
 
 <!-- VLA:THEORY-NAV:END -->
