@@ -71,7 +71,7 @@
 
 > 上方保留人工导读与主题分组。本节列出本目录内全部 Git 已追踪 Markdown 文件，包含综述与索引，不含 README。按文件路径排序。
 
-**共 50 份文档。**
+**共 51 份文档。**
 
 - [AlphaNIST：从二值任务奖励中涌现的装配技能 (AlphaNIST: Emergent Assembly Skills from Binary Task Rewards)](./alphanist_emergent_assembly_skills_from_binary_task_rewards_dissection.md)
 - [超越示教：面向 VLA 的强化学习仿真—真实协同训练 (Beyond Imitation: Reinforcement Learning-Based Sim-Real Co-Training for VLA Models)](./beyond_imitation_reinforcement_learning_based_sim_real_co_tr_dissection.md)
@@ -107,6 +107,7 @@
 - [RLinf-VLA：VLA 强化学习的统一高效框架 (RLinf-VLA: A Unified and Efficient Framework for Reinforcement Learning of Vision-Language-Action Models)](./rlinf_vla_a_unified_and_efficient_framework_for_reinforcemen_dissection.md)
 - [RLinf：面向 Embodied / Agentic AI 的 RL 训练基础设施（以及它对 VLA+RL 的意义）](./rlinf_vla_rl_training.md)
 - [學習「何時」與「由哪個」RL 專家接管 VLA 策略 (RouteRLT: Learning When and Which RL Specialist Should Control a Vision-Language-Action Policy)](./routerlt_learning_when_and_which_rl_specialist_should_contro_dissection.md)
+- [RUA-R1：跨异构仿真器扩展机器人操作 Agent 的在线 RL（Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents）](./rua_r1_scaling_reinforcement_learning_across_heterogeneous_s_dissection.md)
 - [SARM：阶段感知奖励建模用于长视界机器人操作 (SARM: Stage-Aware Reward Modeling for Long Horizon Robot Manipulation)](./sarm_stage_aware_reward_modeling_for_long_horizon_robot_mani_dissection.md)
 - [扩展验证比扩展策略学习更有效：VLA 对齐的测试时验证框架 (Scaling Verification Can Be More Effective than Scaling Policy Learning for VLA Alignment)](./scaling_verification_can_be_more_effective_than_scaling_poli_dissection.md)
 - [並行仿真中的視覺語言獎勵學習規模化 (Scaling Vision-Language Reward Learning for Robot Manipulation in Parallel Simulation)](./scaling_vision_language_reward_learning_for_robot_manipulati_dissection.md)
