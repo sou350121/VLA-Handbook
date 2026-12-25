@@ -676,6 +676,7 @@
 | PlanSpan: Learning Adaptive Execution Horizons for Vision-Language-Action Models | [link](https://arxiv.org/abs/2612.36206) | 🔧 daily 2026-12-23 |
 | ProbeFlow: Training-Free Adaptive Flow Matching for Vision-Language-Action Models | [link](https://arxiv.org/abs/2603.17850) | 🔧 daily 2026-12-24 |
 | NUDGE: Efficient Structured Action Correction for Vision-Language-Action Models under Latency | [link](https://arxiv.org/abs/2612.38437) | 🔧 daily 2026-12-24 |
+| WAM Beats VLA on Most Tasks in a Controlled Comparison | [link](https://arxiv.org/abs/2612.41454) | [世界模型] 🔧 daily 2026-12-25 |
 
 ### 動作生成
 
@@ -803,6 +804,8 @@
 | RoLT: Robot Learning with Text | [link](https://arxiv.org/abs/2612.30082) | 🔧 daily 2026-12-21 |
 | PipeKV: Low-Latency Inference for Flow-Matching Robot Policies via Progressive KV Refresh | [link](https://arxiv.org/abs/2612.37657) | 🔧 daily 2026-12-23 |
 | ReCycle: Training Visuomotor Diffusion Policies on Unlabeled Data with Cycle-Consistency | [link](https://arxiv.org/abs/2612.38769) | 🔧 daily 2026-12-24 |
+| MF-OPD: On-Policy Distillation for Multi-Task Flow VLAs | [link](https://arxiv.org/abs/2612.41128) | [RL] 🔧 daily 2026-12-25 |
+| EquiKey: Object-Centric SE(3)-Equivariant Keypose Guidance for One-Shot VLA Adaptation | [link](https://arxiv.org/abs/2612.40587) | 🔧 daily 2026-12-25 |
 
 ### 數據
 
@@ -928,6 +931,8 @@
 | TouchICL: Efficient and Evolving Tactile In-Context Learning for Contact-Rich Robot Manipulation | [link](https://arxiv.org/abs/2612.37035) | 🎯 tactile \| 🔧 daily 2026-12-23 |
 | CAFT: Unified Tactile Encoding with Contact-Anchored Force over Time | [link](https://arxiv.org/abs/2612.36765) | 🎯 tactile \| 🔧 daily 2026-12-23 |
 | PrintTac: Reproducible Tactile Fingertips for Scalable Robot Learning | [link](https://arxiv.org/abs/2612.39576) | 🎯 tactile \| 🔧 daily 2026-12-24 |
+| SuTaR: Surrogate-Guided Tactile Residual Learning for Vision-Language-Action Models | [link](https://arxiv.org/abs/2612.40558) | 🎯 tactile \| 🔧 daily 2026-12-25 |
+| Virtual Hand: Test-Time Grasp Canonicalization for Sim-Trained VLAs in Precision Insertion | [link](https://arxiv.org/abs/2612.40013) | 🎯 tactile \| 🔧 daily 2026-12-25 |
 
 ### 其他
 
