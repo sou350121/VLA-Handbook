@@ -90,7 +90,7 @@
 
 > 上方保留人工导读与主题分组。本节列出本目录内全部 Git 已追踪 Markdown 文件，包含综述与索引，不含 README。按文件路径排序。
 
-**共 124 份文档。**
+**共 125 份文档。**
 
 - [AcceRL：面向 VLA 的分布式异步强化学习与世界模型框架 (AcceRL: A Distributed Asynchronous Reinforcement Learning and World Model Framework for Vision-Language-Action Models)](./accerl_a_distributed_asynchronous_reinforcement_learning_and_dissection.md)
 - [AeroAct: 动作中心世界-动作模型用于语言条件四旋翼飞行 (AeroAct: Action-Centered World-Action Models for Language-Conditioned Quadrotor Flight)](./aeroact_action_centered_world_action_models_for_language_con_dissection.md)
@@ -154,6 +154,7 @@
 - [MemoryWAM：高效世界动作模型与持久记忆 (Efficient World Action Modeling with Persistent Memory)](./memorywam_efficient_world_action_modeling_with_persistent_me_dissection.md)
 - [MIND: 世界模型记忆一致性与动作控制评估基准 (MIND: Benchmarking Memory Consistency and Action Control in World Models)](./mind_benchmarking_memory_consistency_and_action_control_in_w_dissection.md)
 - [MIND-V：分层世界模型与RL物理对齐的长程机械操作 (MIND-V: Hierarchical World Model for Long-Horizon Robotic Manipulation with RL-based Physical Alignment)](./mind_v_hierarchical_world_model_for_long_horizon_robotic_man_dissection.md)
+- [运动世界模型：用视频扩散做多模态未来预测与动作控制 (Motion World Models for Robot Control)](./motion_world_models_for_robot_control_dissection.md)
 - [MotionWAM：迈向实时人形机器人世界动作模型 (MotionWAM: Towards Foundation World Action Models for Real-Time Humanoid Loco-Manipulation)](./motionwam_towards_foundation_world_action_models_for_real_ti_dissection.md)
 - [MotuBrain：面向机器人控制的世界-动作统一生成模型 (MotuBrain: An Advanced World Action Model for Robot Control)](./motubrain_an_advanced_world_action_model_for_robot_control_dissection.md)
 - [μ0：可扩展的 3D 交互痕迹世界模型（$\\mu\_0$: A Scalable 3D Interaction-Trace World Model）](./mu0_a_scalable_3d_interaction_trace_world_model_dissection.md)
