@@ -53,7 +53,7 @@
 
 > 上方保留人工导读与主题分组。本节列出本目录内全部 Git 已追踪 Markdown 文件，包含综述与索引，不含 README。按文件路径排序。
 
-**共 153 份文档。**
+**共 154 份文档。**
 
 - [3DROID：可渲染 3D Gaussian 機器人數據集與逐場景可靠性度量 (3DROID: A Renderable 3D Gaussian Dataset with Measured Per-Scene Reliability)](./3droid_a_renderable_3d_gaussian_dataset_with_measured_per_sc_dissection.md)
 - [生物物理線蟲神經環路作為視覺魯棒機器人操作的「任務無關動力學核心」 (A Biophysically Detailed C. elegans Circuit as a Task-Agnostic Dynamical Core for Visually Robust Robot Manipulation)](./a_biophysically_detailed_c_elegans_circuit_as_a_task_agnosti_dissection.md)
@@ -130,6 +130,7 @@
 - [模仿策略的失败发生在接触之间：从目标能力反推数据需求 (Imitation Policies Fail Between Contacts: From Target Capability to Data Requirements)](./imitation_policies_fail_between_contacts_from_target_capabil_dissection.md)
 - [测试时对比流：让通用策略的动作跟上它已经看见的目标 (Improving Generalist Policies via Contrastive Flow at Test-Time)](./improving_generalist_policies_via_contrastive_flow_at_test_t_dissection.md)
 - [生成式科学智能的“开源越线”模型：IntelliFold 2 (IntelliFold 2: Surpassing AlphaFold 3 via Architectural Refinement and Structural Consistency)](./intellifold_2_surpassing_alphafold3_structural_consistency_2026.md)
+- [JASPER：动作无条件未来预测与嵌入正则的端到端 WAM (JASPER: Joint Action–State Prediction with Embedding Regularization)](./jasper_joint_action_state_prediction_with_embedding_regulari_dissection.md)
 - [Jim Fan 2025 机器人年度总结：三条硬教训（硬件 / 评测 / 路线）](./jim_fan_2025_robotics_lessons.md)
 - [Ken Goldberg：在 AI 时代重估传统机器人学 —— 数据质量、基础设施与“GOFE”回归](./ken_goldberg_data_quality_infrastructure.md)
 - [LaGEA：语言引导的具身智能体用于机器人操作 (Language Guided Embodied Agents for Robotic Manipulation)](./lagea_language_guided_embodied_agents_for_robotic_manipulati_dissection.md)
