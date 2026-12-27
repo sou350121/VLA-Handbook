@@ -962,3 +962,4 @@
 | InSync: Aligning System 1 and System 2 in Agentic Robotics via Reinforcement Learning | [link](https://arxiv.org/abs/2612.04415) | [RL] 🔧 daily 2026-12-04 |
 | Support-Constrained RL Enables Real-World Policy Improvement without Real-World Experience | [link](https://arxiv.org/abs/2606.27475) | [RL] 🔧 daily 2026-12-14 |
 | Improving Generalist Policies via Contrastive Flow at Test-Time | [link](https://arxiv.org/abs/2612.27445) | 🔧 daily 2026-12-18 |
+| Small drones: From agile flight to embodied autonomy | [link](https://www.science.org/doi/abs/10.1126/scirobotics.ael8602?af=R) | 📖 daily 2026-12-27 |
