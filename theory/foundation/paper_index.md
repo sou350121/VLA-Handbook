@@ -843,6 +843,7 @@
 | EmbodiX: Robot morphology bridges task intent and robot-native action for embodied intelligence | [link](https://arxiv.org/abs/2612.07456) | 🔧 daily 2026-12-08 |
 | Live Imitation: Robot Learning in Minutes | [link](https://arxiv.org/abs/2612.16126) | [RL] 🔧 daily 2026-12-11 |
 | HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling | [link](https://arxiv.org/abs/2612.24933) | [世界模型] 🔧 daily 2026-12-16 |
+| Semi-Supervised Inverse Dynamics Models: Labeling Human Videos with Robot Actions | [link](https://arxiv.org/abs/2612.40520) | [世界模型] 🔧 daily 2026-12-25 |
 
 ### 部署
 
