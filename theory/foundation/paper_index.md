@@ -806,6 +806,8 @@
 | ReCycle: Training Visuomotor Diffusion Policies on Unlabeled Data with Cycle-Consistency | [link](https://arxiv.org/abs/2612.38769) | 🔧 daily 2026-12-24 |
 | MF-OPD: On-Policy Distillation for Multi-Task Flow VLAs | [link](https://arxiv.org/abs/2612.41128) | [RL] 🔧 daily 2026-12-25 |
 | EquiKey: Object-Centric SE(3)-Equivariant Keypose Guidance for One-Shot VLA Adaptation | [link](https://arxiv.org/abs/2612.40587) | 🔧 daily 2026-12-25 |
+| SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation | [link](https://tldr.takara.ai/p/2612.40948) | [世界模型] 🔧 daily 2026-12-26 |
+| JASPER: Joint Action-State Prediction with Embedding Regularization | [link](https://tldr.takara.ai/p/2612.40588) | [世界模型] 📖 daily 2026-12-26 |
 
 ### 數據
 
@@ -964,3 +966,4 @@
 | Support-Constrained RL Enables Real-World Policy Improvement without Real-World Experience | [link](https://arxiv.org/abs/2606.27475) | [RL] 🔧 daily 2026-12-14 |
 | Improving Generalist Policies via Contrastive Flow at Test-Time | [link](https://arxiv.org/abs/2612.27445) | 🔧 daily 2026-12-18 |
 | Small drones: From agile flight to embodied autonomy | [link](https://www.science.org/doi/abs/10.1126/scirobotics.ael8602?af=R) | 📖 daily 2026-12-27 |
+| WorldShop: Training-Free Scene Editing for Interactive World Models | [link](https://tldr.takara.ai/p/2612.41455) | [世界模型] 📖 daily 2026-12-26 |
