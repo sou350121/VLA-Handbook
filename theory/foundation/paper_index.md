@@ -936,6 +936,8 @@
 | PrintTac: Reproducible Tactile Fingertips for Scalable Robot Learning | [link](https://arxiv.org/abs/2612.39576) | 🎯 tactile \| 🔧 daily 2026-12-24 |
 | SuTaR: Surrogate-Guided Tactile Residual Learning for Vision-Language-Action Models | [link](https://arxiv.org/abs/2612.40558) | 🎯 tactile \| 🔧 daily 2026-12-25 |
 | Virtual Hand: Test-Time Grasp Canonicalization for Sim-Trained VLAs in Precision Insertion | [link](https://arxiv.org/abs/2612.40013) | 🎯 tactile \| 🔧 daily 2026-12-25 |
+| Digitizing force-assisted clinical manipulation and procedure via a wireless, multimodal tactile glove | [link](https://www.nature.com/articles/s41467-026-79749-2) | 🎯 tactile \| 📖 daily 2026-12-28 |
+| High-accuracy Braille interaction through synaptic tactile visualization and optical neural network processing | [link](https://www.nature.com/articles/s41467-026-80330-0) | 🎯 tactile \| 📖 daily 2026-12-28 |
 
 ### 其他
 
