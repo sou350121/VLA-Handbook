@@ -74,7 +74,7 @@
 
 > 上方保留人工导读与主题分组。本节列出本目录内全部 Git 已追踪 Markdown 文件，包含综述与索引，不含 README。按文件路径排序。
 
-**共 78 份文档。**
+**共 79 份文档。**
 
 - [用视觉行动、用触觉校验：Tacmi 给预训练 VLA 外挂触觉记忆](./act_with_sight_verify_by_touch_adapting_vlas_to_object_inser_dissection.md)
 - [主动触觉探索用于刚体姿态与形状估计 (Active Tactile Exploration for Rigid Body Pose and Shape Estimation)](./active_tactile_exploration_for_rigid_body_pose_and_shape_est_dissection.md)
@@ -119,6 +119,7 @@
 - [Spark-0：面向机器人灵巧操作的空间对齐触觉预训练 (Spark-0: Scaling Spatially Aligned Tactile Pretraining for Robot Dexterous Manipulation)](./spark_0_scaling_spatially_aligned_tactile_pretraining_for_ro_dissection.md)
 - [STAR：視-觸-語言-動作模型中的稀疏觸覺表徵學習（面向靈巧手操作）](./star_sparse_tactile_representation_learning_in_vision_tactil_dissection.md)
 - [SuperTac：多模态“电子皮肤” + 触觉语言模型 DOVE（Nature Sensors 2025）](./supertac_dove_multimodal_tactile_sensor.md)
+- [SuTaR：让 VLA 学会“触觉如何改动作” (SuTaR: Surrogate-Guided Tactile Residual Learning for Vision-Language-Action Models)](./sutar_surrogate_guided_tactile_residual_learning_for_vision_dissection.md)
 - [TacForcing：执行时触觉反馈的流式动作生成 (TacForcing: Streaming Action Generation with Execution-Time Tactile Feedback)](./tacforcing_streaming_action_generation_with_execution_time_t_dissection.md)
 - [TacMamba: 触觉历史压缩适配器连接快速反射与慢速 VLA 推理 (TacMamba: A Tactile History Compression Adapter Bridging Fast Reflexes and Slow VLA Reasoning)](./tacmamba_a_tactile_history_compression_adapter_bridging_fast_dissection.md)
 - [TaCo：异构触觉数据的无损与有损编解码基准 (TaCo: A Benchmark for Lossless and Lossy Codecs of Heterogeneous Tactile Data)](./taco_a_benchmark_for_lossless_and_lossy_codecs_of_heterogene_dissection.md)
