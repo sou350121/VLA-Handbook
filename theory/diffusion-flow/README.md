@@ -66,7 +66,7 @@
 
 > 上方保留人工导读与主题分组。本节列出本目录内全部 Git 已追踪 Markdown 文件，包含综述与索引，不含 README。按文件路径排序。
 
-**共 56 份文档。**
+**共 57 份文档。**
 
 - [动作生成范式详解 (Action Representations &amp; Generation)](./action_representations.md)
 - [动作到动作流匹配 (Action-to-Action Flow Matching)](./action_to_action_flow_matching_dissection.md)
@@ -79,6 +79,7 @@
 - [瓶颈定位：VLA 模型动作生成的边缘架构困境 (Characterizing VLA Models: Identifying the Action Generation Bottleneck for Edge AI Architectures)](./characterizing_vla_models_identifying_the_action_generation_dissection.md)
 - [闭环动作块动态校正：训练-free 扩散策略实时适应 (Closed-Loop Action Chunks with Dynamic Corrections for Training-Free Diffusion Policy)](./closed_loop_action_chunks_with_dynamic_corrections_for_train_dissection.md)
 - [CoMo：从互联网视频学习连续潜在运动 (CoMo: Learning Continuous Latent Motion from Internet Videos for Scalable Robot Learning)](./como_learning_continuous_latent_motion_from_internet_videos_dissection.md)
+- [接触力按需设定：分解式扩散策略与闭环柔顺执行 (Contact Force on Demand: A Factored Diffusion Policy with Closed-Loop Compliant Execution)](./contact_force_on_demand_a_factored_diffusion_policy_with_clo_dissection.md)
 - [收缩扩散策略：通过收缩微分方程实现鲁棒动作扩散 (Contractive Diffusion Policies: Robust Action Diffusion via Contractive Score-Based Sampling with Differential Equations)](./contractive_diffusion_policies_robust_action_diffusion_via_c_dissection.md)
 - [域自适应扩散策略 (Domain Adaptive Diffusion Policy)](./dadp_domain_adaptive_diffusion_policy_dissection.md)
 - [解耦式早退：為 Flow-Matching VLA 做任務相關的算力分配 (Decoupled Early Exits for Task-Dependent Compute Allocation in Flow-Matching VLAs)](./decoupled_early_exits_for_task_dependent_compute_allocation_dissection.md)
