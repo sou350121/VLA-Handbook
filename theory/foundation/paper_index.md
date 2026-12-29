@@ -969,3 +969,5 @@
 | Improving Generalist Policies via Contrastive Flow at Test-Time | [link](https://arxiv.org/abs/2612.27445) | 🔧 daily 2026-12-18 |
 | Small drones: From agile flight to embodied autonomy | [link](https://www.science.org/doi/abs/10.1126/scirobotics.ael8602?af=R) | 📖 daily 2026-12-27 |
 | WorldShop: Training-Free Scene Editing for Interactive World Models | [link](https://tldr.takara.ai/p/2612.41455) | [世界模型] 📖 daily 2026-12-26 |
+| Exploring nonlinear body oscillations for natural quadruped gaits | [link](https://www.nature.com/articles/s42256-026-01320-x) | 📖 daily 2026-12-29 |
+| Soft yet effective robots via holistic co-design | [link](https://www.nature.com/articles/s42256-026-01357-y) | 📖 daily 2026-12-29 |
