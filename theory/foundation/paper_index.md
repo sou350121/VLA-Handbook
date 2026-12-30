@@ -808,6 +808,10 @@
 | EquiKey: Object-Centric SE(3)-Equivariant Keypose Guidance for One-Shot VLA Adaptation | [link](https://arxiv.org/abs/2612.40587) | 🔧 daily 2026-12-25 |
 | SplatWorlds: Scaling Visual Environment Diversity with 3D Gaussian Splatting World Model for Generalizable Robot Manipulation | [link](https://tldr.takara.ai/p/2612.40948) | [世界模型] 🔧 daily 2026-12-26 |
 | JASPER: Joint Action-State Prediction with Embedding Regularization | [link](https://tldr.takara.ai/p/2612.40588) | [世界模型] 📖 daily 2026-12-26 |
+| Why Does Action Chunking Improve Behavioral Cloning Performance in Robotic Control? | [link](https://arxiv.org/abs/2608.02547) | 🔧 daily 2026-12-30 |
+| Resume, Don't Restart: Replanning without Progress Regression in Action-Chunked Robot Policies | [link](https://arxiv.org/abs/2612.46317) | 🔧 daily 2026-12-30 |
+| Idle-Frame Removal Can Erase Gripper Events: A Data-Export Pitfall in Vision-Language-Action Fine-Tuning | [link](https://arxiv.org/abs/2612.46019) | [VLA后训] 🔧 daily 2026-12-30 |
+| Data, Training Duration and Repeatability: Real-Trained SO-101 Policies Evaluated in a Digital Twin | [link](https://arxiv.org/abs/2612.45470) | 🔧 daily 2026-12-30 |
 
 ### 數據
 
@@ -938,6 +942,7 @@
 | Virtual Hand: Test-Time Grasp Canonicalization for Sim-Trained VLAs in Precision Insertion | [link](https://arxiv.org/abs/2612.40013) | 🎯 tactile \| 🔧 daily 2026-12-25 |
 | Digitizing force-assisted clinical manipulation and procedure via a wireless, multimodal tactile glove | [link](https://www.nature.com/articles/s41467-026-79749-2) | 🎯 tactile \| 📖 daily 2026-12-28 |
 | High-accuracy Braille interaction through synaptic tactile visualization and optical neural network processing | [link](https://www.nature.com/articles/s41467-026-80330-0) | 🎯 tactile \| 📖 daily 2026-12-28 |
+| Where and When to Steer: Training-Free Dual-Space Guidance for Vision-Language-Action Policies | [link](https://arxiv.org/abs/2612.45862) | 🎯 tactile \| 🔧 daily 2026-12-30 |
 
 ### 其他
 
