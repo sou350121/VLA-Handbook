@@ -677,6 +677,7 @@
 | ProbeFlow: Training-Free Adaptive Flow Matching for Vision-Language-Action Models | [link](https://arxiv.org/abs/2603.17850) | 🔧 daily 2026-12-24 |
 | NUDGE: Efficient Structured Action Correction for Vision-Language-Action Models under Latency | [link](https://arxiv.org/abs/2612.38437) | 🔧 daily 2026-12-24 |
 | WAM Beats VLA on Most Tasks in a Controlled Comparison | [link](https://arxiv.org/abs/2612.41454) | [世界模型] 🔧 daily 2026-12-25 |
+| When the Gate Does Not Gate: Bounded Memory Injection with Normalized Direction for Vision-Language-Action Models | [link](https://tldr.takara.ai/p/2612.46477) | 🔧 daily 2026-12-31 |
 
 ### 動作生成
 
@@ -812,6 +813,7 @@
 | Resume, Don't Restart: Replanning without Progress Regression in Action-Chunked Robot Policies | [link](https://arxiv.org/abs/2612.46317) | 🔧 daily 2026-12-30 |
 | Idle-Frame Removal Can Erase Gripper Events: A Data-Export Pitfall in Vision-Language-Action Fine-Tuning | [link](https://arxiv.org/abs/2612.46019) | [VLA后训] 🔧 daily 2026-12-30 |
 | Data, Training Duration and Repeatability: Real-Trained SO-101 Policies Evaluated in a Digital Twin | [link](https://arxiv.org/abs/2612.45470) | 🔧 daily 2026-12-30 |
+| BasisMerge: Continual Merging of Vision-Language-Action Policies with Protected Singular Subspaces | [link](https://arxiv.org/abs/2612.47872) | 🔧 daily 2026-12-31 |
 
 ### 數據
 
@@ -850,6 +852,7 @@
 | Live Imitation: Robot Learning in Minutes | [link](https://arxiv.org/abs/2612.16126) | [RL] 🔧 daily 2026-12-11 |
 | HWM-0 Technical Report: Scaling Robot Learning through Unified World Modeling | [link](https://arxiv.org/abs/2612.24933) | [世界模型] 🔧 daily 2026-12-16 |
 | Semi-Supervised Inverse Dynamics Models: Labeling Human Videos with Robot Actions | [link](https://arxiv.org/abs/2612.40520) | [世界模型] 🔧 daily 2026-12-25 |
+| MEMI: Reverse-Engineering What Robots Should Remember | [link](https://arxiv.org/abs/2612.48606) | 🔧 daily 2026-12-31 |
 
 ### 部署
 
@@ -943,6 +946,7 @@
 | Digitizing force-assisted clinical manipulation and procedure via a wireless, multimodal tactile glove | [link](https://www.nature.com/articles/s41467-026-79749-2) | 🎯 tactile \| 📖 daily 2026-12-28 |
 | High-accuracy Braille interaction through synaptic tactile visualization and optical neural network processing | [link](https://www.nature.com/articles/s41467-026-80330-0) | 🎯 tactile \| 📖 daily 2026-12-28 |
 | Where and When to Steer: Training-Free Dual-Space Guidance for Vision-Language-Action Policies | [link](https://arxiv.org/abs/2612.45862) | 🎯 tactile \| 🔧 daily 2026-12-30 |
+| When the Robot's Eye is Captured: Diagnosing and Suppressing Object-Anchored Visual Shortcuts in Deployed Robot Foundation Models | [link](https://arxiv.org/abs/2612.48454) | 🎯 tactile \| 🔧 daily 2026-12-31 |
 
 ### 其他
 
@@ -976,3 +980,4 @@
 | WorldShop: Training-Free Scene Editing for Interactive World Models | [link](https://tldr.takara.ai/p/2612.41455) | [世界模型] 📖 daily 2026-12-26 |
 | Exploring nonlinear body oscillations for natural quadruped gaits | [link](https://www.nature.com/articles/s42256-026-01320-x) | 📖 daily 2026-12-29 |
 | Soft yet effective robots via holistic co-design | [link](https://www.nature.com/articles/s42256-026-01357-y) | 📖 daily 2026-12-29 |
+| PreMo: Decoding Motion Trajectory from Frozen Vision Language Models for Robot Manipulation | [link](https://arxiv.org/abs/2612.47921) | 🔧 daily 2026-12-31 |
