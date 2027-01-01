@@ -96,7 +96,7 @@
 
 > 上方保留人工导读与主题分组。本节列出本目录内全部 Git 已追踪 Markdown 文件，包含综述与索引，不含 README。按文件路径排序。
 
-**共 100 份文档。**
+**共 101 份文档。**
 
 - [ABot-World-0.5：用规模化交互数据换“可依赖的物理后果” (ABot-World-0.5: Reliable Physical Intelligence via Scaling)](./abot_world_05_reliable_physical_intelligence_via_scaling_dissection.md)
 - [动作-效应记忆预训练用于机器人操作 (Action-Effect Memory Pretraining for Robot Manipulation)](./action_effect_memory_pretraining_for_robot_manipulation_dissection.md)
@@ -178,6 +178,7 @@
 - [RoboWorld：面向通用机器人策略评估的快速可靠神经仿真器 (RoboWorld: Fast and Reliable Neural Simulators for Generalist Robot Policy Evaluation)](./roboworld_fast_and_reliable_neural_simulators_for_generalist_dissection.md)
 - [SACQ：面向超低比特 VLA 的结构感知码本量化 (SACQ: Structure-Aware Codebook Quantization for Ultra-Low-Bit Vision-Language-Action Models)](./sacq_structure_aware_codebook_quantization_for_ultra_low_bit_dissection.md)
 - [从 1,500 小时演示到在线纠正：双臂家务操作规模化 (Scaling Bimanual Household Manipulation from 1,500 hours of Demonstrations to On-Policy Corrections)](./scaling_bimanual_household_manipulation_from_1500_hours_of_d_dissection.md)
+- [动作表示预训练扩展灵巧操作 (Scaling Dexterous Manipulation via Action Representation Pretraining)](./scaling_dexterous_manipulation_via_action_representation_pre_dissection.md)
 - [自监督学习 (Self-Supervised Learning)](./self_supervised_learning.md)
 - [Shallow-π：Flow-based VLA 的层深蒸馏 (Shallow-π: Knowledge Distillation for Flow-based VLAs)](./shallow_pi_knowledge_distillation_flow_vla_2026.md)
 - [SimuScene：从单图重建仿真就绪的组合 3D 场景 (SimuScene: Simulation-Ready Compositional 3D Scene Reconstruction from a Single Image)](./simuscene_simulation_ready_compositional_3d_scene_reconstruc_dissection.md)
