@@ -44,6 +44,9 @@
 
 ---
 
+
+**[2027-01-01 更新]** Genesis 在 AMD gfx942（CDNA3 / MI300 级）上对 articulated robot 调用 scene.build() 触发 SIGSEGV，而 gfx950（CDNA4 / MI350）可正常工作；属于新的 GPU 架构兼容性数据，部署前需按 GPU 型号验证。https://github.com/Genesis-Embodied-AI/genesis-world/issues/2962
+
 ## 2. 训练配方与陷阱
 
 ### 2.1 Pi0/Pi0.5 微调
@@ -99,6 +102,12 @@
 
 ---
 
+
+**[2027-01-01 更新]** 分布式数据集 v2.1 到 v3.0 转换存在高互动讨论，涉及分片数据迁移与版本格式差异；转换后需核对 episode/索引一致性，作为训练数据升级检查项。https://github.com/huggingface/lerobot/issues/1998
+
+
+**[2027-01-01 更新]** DAgger rollout 策略无法录制带 HIL 修正的完整 task-attempt episode；使用 DAgger + HIL 采集时需单独设计 episode 边界与修正段记录，避免训练数据不完整。https://github.com/huggingface/lerobot/issues/4626
+
 ## 3. 推理与部署
 
 ### 3.1 Action Chunking 陷阱
@@ -127,6 +136,9 @@
 
 ---
 
+
+**[2027-01-01 更新]** pi0.5 推理性能分析显示，denoise loop 占一个 bf16 chunk 的 86%；讨论方向为静态 prefix KV 缓存与 CUDA Graph 化 denoise 循环，可作为降低 chunk 延迟的优化候选。https://github.com/huggingface/lerobot/issues/5148
+
 ## 4. 模拟器与基准
 
 ### 4.1 ManiSkill
@@ -149,6 +161,12 @@
 - **训练中模型消失（NaN）**：IsaacLab 2294，与浮点溢出相关 ([IsaacLab #2294](https://github.com/isaac-sim/IsaacLab/issues/2294))
 
 ---
+
+
+**[2027-01-01 更新]** MuJoCo 中 flexcomp 通过 include 引入资产时 meshdir 不生效，属于可复现的模型加载路径问题；使用 flexcomp + include 时需显式处理网格路径，避免依赖 meshdir 继承。https://github.com/google-deepmind/mujoco/issues/1834
+
+
+**[2027-01-01 更新]** lerobot[libero] 在 macOS 上可干净安装但会静默遗漏模拟器，问题建议从配置阶段失败而非运行阶段暴露；macOS 环境需显式校验 simulator 可用性。https://github.com/huggingface/lerobot/issues/4388
 
 ## 5. 机器人硬件与数据采集
 
@@ -173,6 +191,9 @@
 
 ---
 
+
+**[2027-01-01 更新]** Genesis IK 出现不连续解（discontinuous IK solutions），提示关节空间控制前需检查 IK 解连续性并增加约束/校验，避免机器人执行跳变轨迹。https://github.com/Genesis-Embodied-AI/genesis-world/issues/1608
+
 ## 6. 跨仓库收敛信号
 
 以下问题在 **2+ 个仓库** 独立出现，代表 VLA 领域的系统性挑战：
@@ -188,18 +209,18 @@
 
 ---
 
-## 7. 框架采纳度信号（2026-12-25 快照）
+## 7. 框架采纳度信号（2027-01-01 快照）
 
 | 框架 | 7d Issues | 采纳阶段 | DFI | 信号 |
 |------|-----------|---------|-----|------|
-| **genesis** | 46 | 早期探索 | 0.01 (low) | 主要摩擦: hardware |
-| **lerobot** | 26 | 早期探索 | 0.05 (low) | 主要摩擦: train |
-| **isaaclab** | 23 | 早期探索 | 0.01 (low) | 主要摩擦: hardware |
-| **gr00t** | 6 | 早期探索 | 0.07 (low) | 主要摩擦: deploy |
+| **lerobot** | 42 | 早期探索 | 0.03 (low) | 主要摩擦: hardware |
+| **isaaclab** | 37 | 开发整合 | 0.03 (low) | 主要摩擦: data |
+| **genesis** | 10 | 混合 | 0.00 (low) | 主要摩擦: deploy |
+| **gr00t** | 7 | 早期探索 | 0.14 (low) | 主要摩擦: deploy |
+| **openvla** | 3 | 混合 | 0.12 (low) | 主要摩擦: hardware |
 | **maniskill** | 3 | 混合 | 0.12 (low) | 主要摩擦: hardware |
-| **mujoco** | 3 | 早期探索 | 0.00 (low) | 主要摩擦: deploy |
-| **openpi** | 2 | 开发整合 | 0.20 (low) | 主要摩擦: hardware |
-| **openvla** | 1 | 生产部署 | 0.15 (low) | 主要摩擦: train |
+| **mujoco** | 2 | 混合 | 0.00 (low) | 主要摩擦: deploy |
+| **openpi** | 1 | 开发整合 | 0.15 (low) | 主要摩擦: train |
 | **rdt** | 0 | **停滞** | 0.00 (low) | 几乎无活动 |
 | **octo** | 0 | **停滞** | 0.00 (low) | 几乎无活动 |
 | **magma** | 0 | **停滞** | 0.00 (low) | 几乎无活动 |
@@ -214,10 +235,10 @@
 | **unitree-rl** | 0 | **停滞** | 0.00 (low) | 几乎无活动 |
 | **gello** | 0 | **停滞** | 0.00 (low) | 几乎无活动 |
 
-> 数据来源: Pulsar GitHub Issues Sensor, 110 issues analyzed in 7-day window
+> 数据来源: Pulsar GitHub Issues Sensor, 105 issues analyzed in 7-day window
 
 ---
 
 *本文档由 Pulsar GitHub Issues Sensor 自动采集 + 人工蒸馏。Issue 链接为 evidence，可直接点击查看原始讨论。*
 
-*最后更新: 2026-12-25*
+*最后更新: 2027-01-01*
