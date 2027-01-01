@@ -66,7 +66,7 @@
 
 > 上方保留人工导读与主题分组。本节列出本目录内全部 Git 已追踪 Markdown 文件，包含综述与索引，不含 README。按文件路径排序。
 
-**共 57 份文档。**
+**共 58 份文档。**
 
 - [动作生成范式详解 (Action Representations &amp; Generation)](./action_representations.md)
 - [动作到动作流匹配 (Action-to-Action Flow Matching)](./action_to_action_flow_matching_dissection.md)
@@ -90,6 +90,7 @@
 - [DreamTrajectory：基于轨迹引导与世界模型对齐的移动操作 VLA (DreamTrajectory: Trajectory-Guided Action Generation with World Model Alignment for Mobile Manipulation)](./dreamtrajectory_trajectory_guided_action_generation_with_wor_dissection.md)
 - [DSSP：基于全历史编码的扩散状态空间策略 (Diffusion State Space Policy with Full-History Encoding)](./dssp_diffusion_state_space_policy_with_full_history_encoding_dissection.md)
 - [力场流匹配：从单演示生成力觉数据学习 3D 顺应性策略 (Flow with the Force Field: Learning 3D Compliant Flow Matching Policies from Force and Demonstration-Guided Simulation Data)](./flow_with_the_force_field_learning_3d_compliant_flow_matchin_dissection.md)
+- [FlowTether：嵌套漂移下的 Flow-Matching VLA 在线策略蒸馏 (FlowTether: Online Policy Distillation for Flow-Matching Vision-Language-Action Models under Nested Drift)](./flowtether_online_policy_distillation_for_flow_matching_visi_dissection.md)
 - [Freeze, Share, Shrink：冻结、共享、压缩——重思扩散策略的动作骨干 (Freeze, Share, Shrink: Rethinking the Action Backbone in Diffusion Policies)](./freeze_share_shrink_rethinking_the_action_backbone_in_diffus_dissection.md)
 - [GeCO：时间无条件流匹配用于自适应鲁棒机器人控制 (Generative Control as Optimization: Time Unconditional Flow Matching for Adaptive and Robust Robotic Control)](./generative_control_as_optimization_time_unconditional_flow_m_dissection.md)
 - [Hyper-DP3：频域感知的3D扩散策略轻量化重构 (Frequency-Aware Right-Sizing of 3D Diffusion Policies for Visuomotor Control)](./hyper_dp3_frequency_aware_right_sizing_of_3d_diffusion_polic_dissection.md)
