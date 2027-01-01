@@ -814,6 +814,9 @@
 | Idle-Frame Removal Can Erase Gripper Events: A Data-Export Pitfall in Vision-Language-Action Fine-Tuning | [link](https://arxiv.org/abs/2612.46019) | [VLA后训] 🔧 daily 2026-12-30 |
 | Data, Training Duration and Repeatability: Real-Trained SO-101 Policies Evaluated in a Digital Twin | [link](https://arxiv.org/abs/2612.45470) | 🔧 daily 2026-12-30 |
 | BasisMerge: Continual Merging of Vision-Language-Action Policies with Protected Singular Subspaces | [link](https://arxiv.org/abs/2612.47872) | 🔧 daily 2026-12-31 |
+| CFG-DAgger: Learning from Corrections, Steering Away from Mistakes | [link](https://arxiv.org/abs/2612.51021) | 🔧 daily 2027-01-01 |
+| MemoWrist: Spatial Memory for Real-Time Robot Manipulation with a Single Wrist Camera | [link](https://arxiv.org/abs/2612.49995) | [VLA后训] 🔧 daily 2027-01-01 |
+| OpenLAM: A Latent Action Foundation Model for World Modeling and Robot Control | [link](https://arxiv.org/abs/2612.49308) | [世界模型] 🔧 daily 2027-01-01 |
 
 ### 數據
 
@@ -947,6 +950,7 @@
 | High-accuracy Braille interaction through synaptic tactile visualization and optical neural network processing | [link](https://www.nature.com/articles/s41467-026-80330-0) | 🎯 tactile \| 📖 daily 2026-12-28 |
 | Where and When to Steer: Training-Free Dual-Space Guidance for Vision-Language-Action Policies | [link](https://arxiv.org/abs/2612.45862) | 🎯 tactile \| 🔧 daily 2026-12-30 |
 | When the Robot's Eye is Captured: Diagnosing and Suppressing Object-Anchored Visual Shortcuts in Deployed Robot Foundation Models | [link](https://arxiv.org/abs/2612.48454) | 🎯 tactile \| 🔧 daily 2026-12-31 |
+| PiVLA: Physical-Interaction-aware Vision-Language-Action Policy for Force-Sensitive Manipulation | [link](https://arxiv.org/abs/2612.49205) | 🎯 tactile \| 🔧 daily 2027-01-01 |
 
 ### 其他
 
