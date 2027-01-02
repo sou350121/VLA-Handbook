@@ -3,6 +3,8 @@
 本章节提供 VLA 算法落地常用硬件的**参考价格**与**选型建议**。
 详细的技术参数与产品解析，请移步 **[机器人产品大百科](../product/README.md)**。
 
+需要核对当前公开标价时，可参考 [Global Robot Index 价格表](https://globalrobotindex.com/zh/price-index?utm_source=vla-handbook&utm_medium=referral&utm_campaign=robot_data_jan27&utm_content=hardware_pricing)：逐条注明商店与核对日期。覆盖有限：📎 2026-12-29 快照中，235 款灵巧手与夹爪仅 15 款有公开标价，208 款人形机器人仅 8 款（[数据集 DOI](https://doi.org/10.5281/zenodo.25751693)），其余仍需询价。
+
 > [!NOTE]
 > 价格仅供参考，实际成交价受汇率、关税、代理商折扣及配置影响较大。
 
@@ -106,6 +108,9 @@
     *   **算法**：需要学习“非接触式策略”（如利用手指将手机推至桌面边缘再抓取），这对 VLA 的逻辑推理能力提出了极高要求。
 
 ### 1.4 价格与选型表
+
+| 厂商 | 型号 | 参考价格 (RMB) | 特点 | 详情 |
+| :--- | :--- | :--- | :--- | :--- |
 | **Inspire** | RH56DFX | ~7.4万 - 15.5万 | 科研, 人形集成 | [Link](../product/hands.md#inspire-rh56dfx) |
 | **Unitree** | Dex3-1 | ~5.7万 - 6万 | 通用抓取 | [Link](../product/hands.md#unitree-dex3-1) |
 | **Agibot** | OmniHand | ~1.45万 | **高性价比**, 科研 | [Link](../product/hands.md#agibot-灵犀-x1) |
