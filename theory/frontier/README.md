@@ -53,7 +53,7 @@
 
 > 上方保留人工导读与主题分组。本节列出本目录内全部 Git 已追踪 Markdown 文件，包含综述与索引，不含 README。按文件路径排序。
 
-**共 163 份文档。**
+**共 164 份文档。**
 
 - [3DROID：可渲染 3D Gaussian 機器人數據集與逐場景可靠性度量 (3DROID: A Renderable 3D Gaussian Dataset with Measured Per-Scene Reliability)](./3droid_a_renderable_3d_gaussian_dataset_with_measured_per_sc_dissection.md)
 - [生物物理線蟲神經環路作為視覺魯棒機器人操作的「任務無關動力學核心」 (A Biophysically Detailed C. elegans Circuit as a Task-Agnostic Dynamical Core for Visually Robust Robot Manipulation)](./a_biophysically_detailed_c_elegans_circuit_as_a_task_agnosti_dissection.md)
@@ -163,6 +163,7 @@
 - [PhysicsLENS：診斷視頻生成模型的「物理屬性盲區」 (PhysicsLENS: Diagnosing Physical Property Blindness in Video Generation Models)](./physicslens_diagnosing_physical_property_blindness_in_video_dissection.md)
 - [鸽子“自带导航”的硬核机制：内耳前庭系统的电流检测式磁感（2025 Science + Nature 新闻解读）](./pigeon_magnetoreception_vestibular_electrosense.md)
 - [PoseAdapt：位姿条件化动作策略学习与测试时适应 (PoseAdapt: Pose-Conditioned Action Policy Learning with Test-Time Adaptation for Robotic Manipulation)](./poseadapt_pose_conditioned_action_policy_learning_with_test_dissection.md)
+- [预训练编辑器：面向机器人基础模型的通用动作编辑 (Pretrain the Editor: Towards Generalizable Action Editing for Robot Foundation Models)](./pretrain_the_editor_towards_generalizable_action_editing_for_dissection.md)
 - [PyRUA-Coder 1.0：用代码承载动作、用残差上下文替代思维链 (PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent)](./pyrua_coder_10_towards_a_real_time_open_world_robot_use_agen_dissection.md)
 - [R2S-Eval：基于 VLM 偏好评估的真实到仿真校准机器人评测框架 (R2S-Eval: Robot Evaluation with Real-to-Sim Calibration via Vision-Language Models)](./r2s_eval_robot_evaluation_with_real_to_sim_calibration_via_v_dissection.md)
 - [R3M-WAM：反思端到端记忆监督的历史依赖机器人操作 (R3M-WAM: Rethinking End-to-End Memory Supervision for History-Dependent Robotic Manipulation)](./r3m_wam_rethinking_end_to_end_memory_supervision_for_history_dissection.md)
