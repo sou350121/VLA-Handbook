@@ -678,6 +678,7 @@
 | NUDGE: Efficient Structured Action Correction for Vision-Language-Action Models under Latency | [link](https://arxiv.org/abs/2612.38437) | 🔧 daily 2026-12-24 |
 | WAM Beats VLA on Most Tasks in a Controlled Comparison | [link](https://arxiv.org/abs/2612.41454) | [世界模型] 🔧 daily 2026-12-25 |
 | When the Gate Does Not Gate: Bounded Memory Injection with Normalized Direction for Vision-Language-Action Models | [link](https://tldr.takara.ai/p/2612.46477) | 🔧 daily 2026-12-31 |
+| Lifted Bellman Linear Programming for Offline RL over Action Chunks: Steering and Policy Extraction for VLA Models | [link](https://arxiv.org/abs/2611.39337) | [RL] 🔧 daily 2027-01-02 |
 
 ### 動作生成
 
@@ -817,6 +818,7 @@
 | CFG-DAgger: Learning from Corrections, Steering Away from Mistakes | [link](https://arxiv.org/abs/2612.51021) | 🔧 daily 2027-01-01 |
 | MemoWrist: Spatial Memory for Real-Time Robot Manipulation with a Single Wrist Camera | [link](https://arxiv.org/abs/2612.49995) | [VLA后训] 🔧 daily 2027-01-01 |
 | OpenLAM: A Latent Action Foundation Model for World Modeling and Robot Control | [link](https://arxiv.org/abs/2612.49308) | [世界模型] 🔧 daily 2027-01-01 |
+| Pretrain the Editor: Towards Generalizable Action Editing for Robot Foundation Models | [link](https://arxiv.org/abs/2611.38517) | [RL] 🔧 daily 2027-01-02 |
 
 ### 數據
 
