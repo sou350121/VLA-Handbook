@@ -318,3 +318,4 @@
 | 2026-12-15 | LimX Dynamics | product | 逐际动力发布固定底盘灵巧手安装指南，说明如何将 TRON 2 双臂机器人原装二指夹爪替换为舞肌 Wuji Hand 2 灵巧手，并完成 12V 隔离供电、网络与线缆整理。 | 🔧 | news | https://www.limxdynamics.com/zh/documents/897509964476715008#1 |
 | 2026-12-15 | LimX Dynamics | product | 逐际动力发布移动版 Wuji Hand 2 安装指南，适用于配备移动底盘/升降立柱的 TRON 2 双臂机器人，涵盖灵巧手替换、48V 转 12V 隔离供电与网络拓扑接线。 | 🔧 | news | https://www.limxdynamics.com/ko/documents/920722544242331648#1 |
 | 2026-12-15 | LimX Dynamics | product | 逐际动力发布 Wuji Hand 2 VR 遥操作使用手册，指导 TRON 2 + 舞肌 Wuji Hand 2 灵巧手 + IO 遥操作套件（TeleXperience III NEC 版）的硬件连接、穿戴、实机遥操作及数据录制。 | 🔧 | news | https://www.limxdynamics.com/zh/documents/920747238702059520#1 |
+| 2027-01-01 | Genesis | sim | v1.8.0 released |  | github_release | https://github.com/Genesis-Embodied-AI/genesis-world/releases/tag/v1.8.0 |
